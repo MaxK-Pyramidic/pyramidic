@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+# IRAM fragment applied by the micro-app build recipe when
+# CONFIG_MICROAPP_OPUS_HOT_IRAM is on (default). Places the hot Opus codec
+# objects (entdec, mathops, dsps_dotprod_s16_ae32 where present, kiss_fft)
+# in IRAM. Placement only; never changes output.
+
+[mapping:opus_hot_leaves_fft_codec]
+archive: libesp_codec.a
+entries:
+    entdec (noflash_text)
+    mathops (noflash_text)
+    dsps_dotprod_s16_ae32 (noflash_text)
+    kiss_fft (noflash_text)
+
+[mapping:opus_hot_leaves_fft_espdsp]
+archive: libespressif__esp-dsp.a
+entries:
+    dsps_dotprod_s16_ae32 (noflash_text)

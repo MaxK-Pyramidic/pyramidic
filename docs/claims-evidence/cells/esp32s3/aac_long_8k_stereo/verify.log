@@ -1,0 +1,23 @@
+PASS boot ELF sha8 matches built ELF boot=c8d057c87f22460d built=c8d057c87f22460d
+PASS boot build= id matches built ELF build=c8d057c87f22460d
+PASS fingerprint clean count=1
+PASS no forced_generic in log
+PASS speed contract
+PASS zero MICROAPP_POLL
+PASS two MICROAPP_RESULT count=2
+PASS RESULT elements ['pyramidic', 'audio_sonic']
+PASS RESULT machine fields
+PASS one MICROAPP_AB mode=ab count=1
+PASS one MICROAPP_CONFIG mode/flash/cache/rings count=1
+PASS MICROAPP_DONE once
+PASS zero MICROAPP_ERROR
+PASS no crash markers {}
+PASS zero ovf lines
+PASS flash verified
+PASS reconnect log exists
+PASS port free after run rc=1 out=''
+CONTEXT pyramidic full_rtf=21.414 target=21.65 ceiling=21.65 window_rtf=23.238 min_heap_kb=110 min_largest_kb=80
+CONTEXT adf full_rtf=7.959 min_heap_kb=115 min_largest_kb=84
+CONTEXT ab ratio=2.691
+CONTEXT timing: arrival_s=181 cap_s=300 elapsed_s=202 target=esp32s3 flavour=aac_long_8k_stereo mode=qio port=<serial>
+CELL_VERIFY: PASS

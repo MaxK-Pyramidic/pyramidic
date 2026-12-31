@@ -1,0 +1,10 @@
+I (226) MICROAPP: Pyramidic micro-app build=ada9848d5041552e
+I (236) MICROAPP: fingerprint: mode=ab element=both flavour=aac_96k_stereo codec=aac nominal=96000 dsp=96000 path=pyramid form=unified-pyramid sink=pcm5102a pins=18/17/16 xsmt=13 start=3.2 max=64.0 tol=3.5 PAGE=2048B FRAMES=512 RESERVE=1 FEED_MODE=1 WAIT=10ms OUT_HALF_W=0 OUT_START=1 rings=1024/4096/2048 heap=216K
+I (266) MICROAPP: speed contract: element min=0.1x max=64.0x, search policy start=3.2x max=64.0x
+W (6556) AAC_DECODER: Output aborted -3 4096
+W (27316) AAC_DECODER: Output aborted -3 4096
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"aac_96k_stereo","codec":"aac","nominal_rate":96000,"decoded_rate":96000,"dsp_rate":96000,"path":"pyramid","element":"pyramidic","target":3.460,"ceiling":3.460,"window_rtf":3.351,"full_rtf":3.343,"min_heap_kb":9,"min_largest_kb":5,"frames":2221123,"wall_us":6919995,"music_info":true,"build":"ada9848d5041552e"}
+MICROAPP_ERROR {"schema":1,"mode":"ab","element":"audio_sonic","flavour":"aac_96k_stereo","rc":-1}
+I (38896) MICROAPP: MICROAPP_DONE
+MICROAPP_POLL_COUNT=0
+FORCED_GENERIC_COUNT=0

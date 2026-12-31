@@ -1,0 +1,31 @@
+Pyramidic
+Copyright (c) 2026 MaxK
+
+This product includes software derived from the Sonic library:
+
+  Sonic — Copyright 2010 Bill Cox
+  https://github.com/waywardgeek/sonic
+  Commit: b93885dcb70aae50c6f76b0fe4e0868f029a077e
+  Licensed under the Apache License, Version 2.0.
+
+The flat core files under components/pyramidic/ are modified and adapted
+versions of the upstream Sonic library. The modifications are: an integer-native
+DSP rework and pruning of the float, spectrogram, and unused API surface.
+
+The files pc/wave.c and pc/wave.h are derived from the upstream Sonic wave
+I/O example (commit b93885dcb70aae50c6f76b0fe4e0868f029a077e, Copyright 2010
+Bill Cox). pc/wave.c is modified: the WAV header writes channel-aware byteRate
+and blockAlign values, and comments and whitespace were tidied; it carries a
+modification notice at the top of the file. pc/wave.h is an unmodified copy.
+
+The sample media under assets/ is in the public domain. The Bill Cox-derived
+files come from the upstream Sonic samples, whose README states that all sound
+samples are in the public domain. The long excerpt is derived from a LibriVox
+recording of The Seven Wonders of the Ancient World (Edgar James Banks, 1916),
+section I, read by LibriVox volunteer THBosc; LibriVox publishes its recordings
+as public domain in the USA and states that readers donate them to the public
+domain. The derived files (trimmed, resampled, and re-encoded versions) remain
+public domain. The full chain of custody, quoted statements, and SHA-256 hashes
+are in assets/RIGHTS.md.
+
+Pyramidic itself is licensed under the Apache License, Version 2.0. See LICENSE.

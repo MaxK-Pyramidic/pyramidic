@@ -1,0 +1,32 @@
+I (248) MICROAPP: Pyramidic micro-app build=ae4dc6cc85b80ed3
+
+I (258) MICROAPP: fingerprint: mode=ab element=both flavour=opus_long_48k_stereo codec=opus nominal=48000 dsp=48000 path=pyramid form=unified-pyramid sink=pcm5102a pins=18/17/16 xsmt=13 start=3.2 max=64.0 tol=3.5 PAGE=2048B FRAMES=512 RESERVE=1 FEED_MODE=1 WAIT=10ms OUT_HALF_W=0 OUT_START=1 rings=1024/4096/2048 heap=216K
+
+I (288) MICROAPP: speed contract: element min=0.1x max=64.0x, search policy start=3.2x max=64.0x
+
+W (6578) OPUS_DECODER: output aborted -3 3840
+
+W (12958) OPUS_DECODER: output aborted -3 3840
+
+W (19348) OPUS_DECODER: output aborted -3 3840
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"opus_long_48k_stereo","codec":"opus","nominal_rate":48000,"decoded_rate":48000,"dsp_rate":48000,"path":"pyramid","element":"pyramidic","target":2.711,"ceiling":2.711,"window_rtf":2.637,"full_rtf":2.618,"min_heap_kb":37,"min_largest_kb":14,"frames":4315420,"wall_us":34339996,"music_info":true,"build":"ae4dc6cc85b80ed3"}
+
+W (63398) OPUS_DECODER: output aborted -3 3840
+
+W (69698) OPUS_DECODER: output aborted -3 3840
+
+W (75938) OPUS_DECODER: output aborted -3 3840
+
+W (82188) OPUS_DECODER: output aborted -3 3840
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"opus_long_48k_stereo","codec":"opus","nominal_rate":48000,"decoded_rate":48000,"dsp_rate":48000,"path":"pyramid","element":"audio_sonic","target":2.392,"ceiling":2.392,"window_rtf":2.348,"full_rtf":2.331,"min_heap_kb":27,"min_largest_kb":7,"frames":4312868,"wall_us":38550038,"music_info":true,"build":"ae4dc6cc85b80ed3"}
+
+MICROAPP_AB {"schema":1,"mode":"ab","flavour":"opus_long_48k_stereo","codec":"opus","nominal_rate":48000,"dsp_rate":48000,"path":"pyramid","pyramidic_target":2.711,"pyramidic_ceiling":2.711,"pyramidic_full_rtf":2.618,"adf_target":2.392,"adf_ceiling":2.392,"adf_full_rtf":2.331,"ratio":1.123,"pyramidic_min_heap_kb":37,"pyramidic_min_largest_kb":14,"build":"ae4dc6cc85b80ed3"}
+
+MICROAPP_CONFIG {"schema":3,"mode":"ab","flavour":"opus_long_48k_stereo","element":"pyramidic","cpu_mhz":240,"icache_kb":16,"dcache_kb":8,"psram_kb":0,"flash_mb":4,"flash":{"mode":"qio","freq_mhz":80,"mode_source":"esp_flash","freq_source":"kconfig"},"rings":{"src":1024,"dec":4096,"element":2048},"feed":{"wait_ms":10,"mode":1,"calls":13338,"bytes":17283840,"dry":1,"max_burst":2048},"output":{"page_frames":750,"page_bytes":3000,"start_pages":1,"max_pages":0,"pages_high":1,"pages_alloc":1},"core":{"w_frames":1476,"in":8192,"in_page_bytes":2048,"in_page_frames":512,"in_pages_cfg":1,"in_pages_cap":4,"in_pages_alloc":5,"in_pages_high":5,"out":3000,"skip3":984,"skipn":246,"budget_frames":1476,"gs":3},"heap_kb":53,"largest_kb":25}
+
+I (124338) MICROAPP: MICROAPP_DONE
+
+MICROAPP_POLL_COUNT=0
+FORCED_GENERIC_COUNT=0

@@ -1,0 +1,215 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+menu "Pyramidic micro-app"
+
+    menu "Run"
+
+        choice MICROAPP_MODE
+            prompt "Mode"
+            default MICROAPP_MODE_AB
+            help
+                A/B runs Pyramidic, then the ADF reference element, each measured to its ceiling.
+                Single runs one element.
+
+            config MICROAPP_MODE_AB
+                bool "A/B: Pyramidic then ADF audio_sonic"
+
+            config MICROAPP_MODE_SINGLE
+                bool "Single: one element"
+        endchoice
+
+        choice MICROAPP_ELEMENT
+            prompt "Element"
+            depends on MICROAPP_MODE_SINGLE
+            default MICROAPP_ELEMENT_PYRAMIDIC
+            help
+                The element used in single mode. A/B mode runs both.
+
+            config MICROAPP_ELEMENT_PYRAMIDIC
+                bool "Pyramidic"
+
+            config MICROAPP_ELEMENT_ADF_REF
+                bool "ADF audio_sonic"
+        endchoice
+
+        choice MICROAPP_FLAVOUR
+            prompt "Flavour (one per build)"
+            default MICROAPP_FLAVOUR_OPUS_48K_STEREO
+
+            config MICROAPP_FLAVOUR_OPUS_48K_STEREO
+                bool "Opus 48k stereo (48 kbps Hybrid; default)"
+
+            config MICROAPP_FLAVOUR_OPUS_LONG_48K_STEREO
+                bool "Opus long 48k stereo (90 s; 48 kbps Hybrid)"
+
+            config MICROAPP_FLAVOUR_OPUS_LONG_48K_MONO
+                bool "Opus long 48k mono (90 s; 48 kbps Hybrid)"
+
+            config MICROAPP_FLAVOUR_AAC_8K_STEREO
+                bool "AAC 8k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_16K_STEREO
+                bool "AAC 16k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_22K05_STEREO
+                bool "AAC 22.05k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_44K1_STEREO
+                bool "AAC 44.1k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_88K2_STEREO
+                bool "AAC 88.2k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_96K_STEREO
+                bool "AAC 96k stereo (128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_8K_STEREO
+                bool "AAC long 8k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_16K_STEREO
+                bool "AAC long 16k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_22K05_STEREO
+                bool "AAC long 22.05k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_44K1_STEREO
+                bool "AAC long 44.1k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_88K2_STEREO
+                bool "AAC long 88.2k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_96K_STEREO
+                bool "AAC long 96k stereo (90 s; 128 kbps LC target)"
+
+            config MICROAPP_FLAVOUR_AAC_LONG_44K1_MONO
+                bool "AAC long 44.1k mono (90 s; 128 kbps LC target)"
+        endchoice
+
+        config MICROAPP_START_SPEED
+            int "Ceiling search start speed (tenths, 32 = 3.2x)"
+            default 32
+            range 10 640
+
+        config MICROAPP_MAX_SPEED
+            int "Ceiling search maximum speed (tenths, 640 = 64.0x)"
+            default 640
+            range 10 640
+            help
+                App-owned search policy, clamped at runtime to the element's
+                effective core cap (PYRAMIDIC_MAX_SPEED = 64.0x, queried from
+                the element getter). The upstream reference default is 20.0x;
+                this app's default maximum is 64.0x, a backstop above the
+                chip's true ceiling (not a claim that any chip reaches it).
+                The ADF reference element is separately clamped to the
+                ADF-documented 0.1-8.0x range (esp-adf v2.7 audio_sonic).
+
+        config MICROAPP_TOLERANCE_PCT
+            int "Ceiling tolerance (tenths of a percent, 35 = 3.5%)"
+            default 35
+            range 5 100
+
+    endmenu
+
+    menu "Pipeline"
+
+        # Rationale: both codecs share the shipped rings 4K/8K/8K (not an
+        # AAC-only tuning); the split by codec exists so one side can be
+        # overridden without touching the other. Targets resolve 4/8/8 from
+        # the base defaults; ESP32-S2 overrides to 1K/4K/2K in
+        # sdkconfig.defaults.esp32s2 (the 16 KB I-cache build cannot keep the
+        # 8 KB decoder ring, and the small element ring lets the Pyramidic
+        # leg run AAC 96 kHz).
+        config MICROAPP_SOURCE_OUT_RB
+            int "Opus source output ringbuffer (bytes)"
+            range 512 65536
+            default 4096
+
+        config MICROAPP_DECODER_OUT_RB
+            int "Opus decoder output ringbuffer (bytes)"
+            range 512 65536
+            default 8192
+
+        config MICROAPP_ELEMENT_OUT_RB
+            int "Opus element output ringbuffer (bytes)"
+            range 512 65536
+            default 8192
+
+        # Rationale: AAC carries smaller frames and a lighter decode path than
+        # Opus; 4K/8K/8K leaves enough elasticity and frees memory for the
+        # element's initial output page allocation.
+        config MICROAPP_AAC_SOURCE_OUT_RB
+            int "AAC source output ringbuffer (bytes)"
+            range 512 65536
+            default 4096
+
+        config MICROAPP_AAC_DECODER_OUT_RB
+            int "AAC decoder output ringbuffer (bytes)"
+            range 512 65536
+            default 8192
+
+        config MICROAPP_AAC_ELEMENT_OUT_RB
+            int "AAC element output ringbuffer (bytes)"
+            range 512 65536
+            default 8192
+
+        # Rationale: the core input capacity is frozen at stream open as
+        # ceil(W / page_frames) + reserve pages; reserve is the only input
+        # geometry knob left to the build. Default 3 is the measured shipped
+        # shape; ESP32-S2 overrides to 1 in sdkconfig.defaults.esp32s2 for
+        # heap headroom under its 16 KB I-cache, and lower values shrink the
+        # input pool at the cost of burst slack.
+        config MICROAPP_INPUT_RESERVE_PAGES
+            int "Input reserve pages (each 2048 bytes)"
+            range 0 8
+            default 3
+            help
+                Extra input ring capacity pages above the one-window floor.
+                Capacity is frozen at open as ceil(W / page_frames) + reserve,
+                and each reserve page is a fixed 2,048 bytes. The default 3 is
+                the measured shipped shape; ESP32-S2 ships 1 via
+                sdkconfig.defaults.esp32s2. Lower values shrink the input pool
+                at the cost of burst slack.
+
+        # Rationale: Kconfig has no read-only symbol; a comment line makes the
+        # fixed page size visible in menuconfig without making it editable.
+        comment "Input page size: 2048 bytes (fixed, not configurable)"
+
+        # Rationale: hot Opus codec objects in IRAM is the measured shipped
+        # placement (default on); the switch lets a build trade that placement
+        # for IRAM headroom. Placement only, never output; the exact object
+        # set is chosen per target internally.
+        config MICROAPP_OPUS_HOT_IRAM
+            bool "Place hot Opus codec objects in IRAM"
+            default y
+            help
+                On (default) places the hot Opus codec objects in IRAM on every
+                supported target: the measured shipped configuration. Off
+                keeps the same objects in flash and frees IRAM. Placement
+                only, never output; the exact object set is chosen per target
+                internally, and off is not a measured throughput configuration.
+
+    endmenu
+
+    menu "Board"
+
+        config MICROAPP_PCM5102_XSMT_GPIO
+            int "PCM5102A XSMT soft-mute GPIO (-1 = unused)"
+            default 13
+            range -1 48
+            help
+                XSMT soft-mute pin for the PCM5102A board. Default 13 drives
+                the default PCM5102A wiring's XSMT line (GPIO13; ESP32-C3
+                defaults to GPIO10); set -1 to leave the
+                line untouched for boards with no DAC or XSMT tied high.
+
+    endmenu
+
+    menu "Diagnostics"
+
+        config MICROAPP_HEARTBEAT
+            bool "Heartbeat log"
+            default y
+
+    endmenu
+
+endmenu

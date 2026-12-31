@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+# Shared library symbol visibility: export only the 19 public pyramidic.h symbols.
+PYRAMIDIC_1.0 {
+  global:
+    pyramidicGetMinSpeed;
+    pyramidicGetMaxSpeed;
+    pyramidicCreateStream;
+    pyramidicDestroyStream;
+    pyramidicWriteShortToStream;
+    pyramidicReadShortFromStream;
+    pyramidicFlushStream;
+    pyramidicSamplesAvailable;
+    pyramidicInputCapacity;
+    pyramidicInputBacklog;
+    pyramidicFeedShortToStream;
+    pyramidicProcessStream;
+    pyramidicGetSpeedQ15;
+    pyramidicSetSpeedQ15;
+    pyramidicGetPitchQ8;
+    pyramidicSetPitchQ8;
+    pyramidicGetVolumeQ15;
+    pyramidicSetVolumeQ15;
+    pyramidicSetQuality;
+  local:
+    *;
+};

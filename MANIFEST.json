@@ -1,0 +1,1390 @@
+{
+  "file_count": 277,
+  "files": [
+    {
+      "path": "./.github/workflows/ci.yml",
+      "sha256": "fe5fb8ff1b82e7a45ce6b31320517c4114a09f562971f66f89064c68158f0068",
+      "size": 8129
+    },
+    {
+      "path": "./.gitignore",
+      "sha256": "e27180b40952eee1b7c58b9f93b9d9e3069f79b625ce933ee3f6a8d427a5e3b9",
+      "size": 306
+    },
+    {
+      "path": "./CHANGELOG.md",
+      "sha256": "fa02b6c007a3af24df43a7a5aa9cbc6096626d95275773ccb8448f49ac47c9ff",
+      "size": 5441
+    },
+    {
+      "path": "./FAQ.md",
+      "sha256": "4a6e62309abc79def0180d7a5514c44cf4a8e1066a7142b869347f4b7dbeb558",
+      "size": 16341
+    },
+    {
+      "path": "./LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "path": "./NOTICE",
+      "sha256": "785763788c6bda71e7dd92c2bd5268e7de1705feebb65757519f8e9f4e369389",
+      "size": 1628
+    },
+    {
+      "path": "./README.md",
+      "sha256": "03b4a1d5b5729a6ab8da602ba5fd921ce8b662738fa50124ca79a846e57ae2cb",
+      "size": 5657
+    },
+    {
+      "path": "./assets/README.md",
+      "sha256": "383daa7d70855750e1efeb1c8896b119dbed5ee04799c8c2be423e60c9a4f833",
+      "size": 12506
+    },
+    {
+      "path": "./assets/RIGHTS.md",
+      "sha256": "529b2c9d18e9381e1951b93eb29325ea0cd928fd5ab81a401c5f9119bb67d136",
+      "size": 14033
+    },
+    {
+      "path": "./assets/goldens.md",
+      "sha256": "81b0447bbe186bc7f2446beee9568b7af4289ca32eb247f4a1263dd7b52b0ca2",
+      "size": 1464
+    },
+    {
+      "path": "./assets/speech_long_16k_stereo.aac",
+      "sha256": "98d186f5ce75fcfcedf609594ee99c163b60983a08bad87c48e864e751c7bd68",
+      "size": 1091939
+    },
+    {
+      "path": "./assets/speech_long_22k05_stereo.aac",
+      "sha256": "1cb44262968766d7da521c5fbd0687230678e61f3391162cc51d94ab118922a3",
+      "size": 1433750
+    },
+    {
+      "path": "./assets/speech_long_44k1_mono.aac",
+      "sha256": "e2a2fb994391582a41062abf2f4cf477a17579e6475a8d2adc81e9b3a25b901f",
+      "size": 1573916
+    },
+    {
+      "path": "./assets/speech_long_44k1_stereo.aac",
+      "sha256": "f6ae0b2403c512599978ec49fea78eb7a8658c38a6957cdd7515cb6ce05f2c86",
+      "size": 1462591
+    },
+    {
+      "path": "./assets/speech_long_48k_mono.opus",
+      "sha256": "d363aa30114f2cdac73883b0b2a6629cb55143501b5b71db28291b9ff1a90025",
+      "size": 519764
+    },
+    {
+      "path": "./assets/speech_long_48k_stereo.opus",
+      "sha256": "dfc57c58bb0aebf68ca25a07051bed965bfe78b352c7cf05f91e7e3bd65f63d6",
+      "size": 513683
+    },
+    {
+      "path": "./assets/speech_long_88k2_stereo.aac",
+      "sha256": "11dd7b25e6af9041d47e1412b3d729670aacb0a07dad772a14869371529363b3",
+      "size": 1497838
+    },
+    {
+      "path": "./assets/speech_long_8k_stereo.aac",
+      "sha256": "bc1eeda48ef83e7239fd46288bae92516461270f2a945f8e02188666b0b4b604",
+      "size": 573718
+    },
+    {
+      "path": "./assets/speech_long_96k_stereo.aac",
+      "sha256": "2ac210712505f5e8efc47cfd40e80e3f3eb3cef39772a66ee3624310f75e68a1",
+      "size": 1509516
+    },
+    {
+      "path": "./assets/speech_long_source.flac",
+      "sha256": "833e07b88855ba8bae3749307a72dbc26e2c712f3c104c3225d2671959d53be6",
+      "size": 3191714
+    },
+    {
+      "path": "./assets/talking.wav",
+      "sha256": "26c3ceacfb31a7300824a3841904f077856bdba41dafba0310c603cabb86d07f",
+      "size": 2045402
+    },
+    {
+      "path": "./assets/talking_16k_stereo.aac",
+      "sha256": "026db0764aaa2ae9d4f9c944bd47c87a3c111d8ce3ad7490343f06a2478f48a3",
+      "size": 260800
+    },
+    {
+      "path": "./assets/talking_22k05_mono.wav",
+      "sha256": "1b7ad99fbb2e28075522683b421bd75cb77cc7ac049cdcb0c91055bb11d73b02",
+      "size": 1022724
+    },
+    {
+      "path": "./assets/talking_22k05_stereo.aac",
+      "sha256": "d0f346fad810be04f835e6514bca09928547ce4f756db4eb3c9631aed0d3b843",
+      "size": 340806
+    },
+    {
+      "path": "./assets/talking_44k1_stereo.aac",
+      "sha256": "499f8abec41d68b6ce89639a80a835fc9d61e8ddb051473df735f0593090f884",
+      "size": 377287
+    },
+    {
+      "path": "./assets/talking_48k_stereo.opus",
+      "sha256": "f8100c7f37437e8ea8516ca61139b5c50ed641fb3ddceb4331485ace29e61137",
+      "size": 139872
+    },
+    {
+      "path": "./assets/talking_88k2_stereo.aac",
+      "sha256": "dc6d06486bc00b8e39cc9db568bc96751bd77a7ffd233401462d505945bcbe41",
+      "size": 385494
+    },
+    {
+      "path": "./assets/talking_8k_stereo.aac",
+      "sha256": "6988cb34f23f10b0818de4b26f320cb9bcc7d148a597aeeae1d9e9d274027e55",
+      "size": 131616
+    },
+    {
+      "path": "./assets/talking_96k_stereo.aac",
+      "sha256": "08f02f01cfd5b4d82a964fadf17d3c7f1d133ab08104aad0da95e0d0ee782edf",
+      "size": 387338
+    },
+    {
+      "path": "./components/pyramidic/CMakeLists.txt",
+      "sha256": "74c6b19f78daa14a5c6f32e18ff3bc3d67a1ec9ac2e7b492a0e284ecbf14eba1",
+      "size": 2496
+    },
+    {
+      "path": "./components/pyramidic/README.md",
+      "sha256": "cdf893a077c8679a2480edaf1b9bff910ec530f6d6c4f0a146fb4e35d0726cb4",
+      "size": 7203
+    },
+    {
+      "path": "./components/pyramidic/idf_component.yml",
+      "sha256": "8cc6d68746ee2a38b19fa21b926fa7d62f4c1d3e05f863534a6ddffb7c3b4299",
+      "size": 81
+    },
+    {
+      "path": "./components/pyramidic/pyramidic.h",
+      "sha256": "ba1e6de6295068fd423d559a7beed6016c9bed374810c3afd342cb50ea7a2696",
+      "size": 8449
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_alloc.c",
+      "sha256": "1aff213c6a10558a4ef033ecd60d02e97cc909f52700b9de783599594544d252",
+      "size": 20972
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_cold.ld",
+      "sha256": "06cb27fadcb321f4d63c9c063f800b57443b1f41842d210a2f4354f5e298103d",
+      "size": 486
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_decimate.c",
+      "sha256": "4715e307a95fc976b1946278ed18dac7346ebbfb568272dd337370e1114e2a57",
+      "size": 2968
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_element.c",
+      "sha256": "030423d2dfa78dbba209bd648267ec9d1b0076df2dd62acd35108df23a1a0b4a",
+      "size": 47789
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_element.h",
+      "sha256": "261c34895b99d2136c86f383fd216ec3dc2c391064ef8eca8ad17e3310d8c882",
+      "size": 7327
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_entry.c",
+      "sha256": "ee02aad91cc62fda93a54fa2ac0330d95ebc68a1f388dfc1e74c2036d504c0c1",
+      "size": 13881
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_flush.c",
+      "sha256": "d308ee2ee51cd1b8d6b3ebb5b68de42e2debe5943b9c27f7bf4ef0c0064a77be",
+      "size": 7673
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_hanning_lut.c",
+      "sha256": "69d24b26af50590dcaff41059d0045ec3f4b836d668464edb78efcef7fb31b61",
+      "size": 2811
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_input_pages.c",
+      "sha256": "935a66b4ae1e6595fb076485b61aa875bf55fedc36673f6da268467a9ec8276e",
+      "size": 15012
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_internal.h",
+      "sha256": "9561b206345b24843d1be24e4aac8d6f2d1a5adb937eb8f6c246fa504405fd32",
+      "size": 40202
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_ola.c",
+      "sha256": "76902de4cec0b9e495bf1180c96eb00baa7b47ca2f2cc57bc5a244dbc07faf8d",
+      "size": 6277
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_orchestrator.c",
+      "sha256": "aebc212bb801e8161d033db06ac773265a1d6be99bbea2a14b7cb0b0365965bd",
+      "size": 20530
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_output_pages.c",
+      "sha256": "ae80df47f2c4adec7c45fa6b09d31989724c0c9572d8ecfdbe4c7b4a6ddc025c",
+      "size": 8549
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_pitch.c",
+      "sha256": "16b9cfb51b354d25cf9db9ac6cff6f18c9545d4b8f81c98a817c812558efdfed",
+      "size": 4006
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_pitch_generic.c",
+      "sha256": "7dc045f40f95f8cbacc108c1c03f6b4bfe95226553c2c87220865ff638667cfb",
+      "size": 5583
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_pitch_internal.h",
+      "sha256": "7841967af2697a4e02848bd1ec61249e617ae1b43f97624e4d614713d809fb60",
+      "size": 1233
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_pitch_pyramid.c",
+      "sha256": "bc8fc02f754a0a4d68d8eab550578339cf3d00b8626912dcfdcf6412b57b5ce2",
+      "size": 21228
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_pitch_refine.c",
+      "sha256": "b1c24e4c0ba700c526d4c2b22053c5f4feb13fa3da3d593adc994c6543e6d72a",
+      "size": 21514
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_shared.h",
+      "sha256": "3552605277689472ae7a80bb41d630664f280b3fffca86c834e86f840f41e18f",
+      "size": 3302
+    },
+    {
+      "path": "./components/pyramidic/pyramidic_state.c",
+      "sha256": "82f6b562f45654b09ffc4549a149fe6c31b362ccf83527f066428270f0011ee4",
+      "size": 10491
+    },
+    {
+      "path": "./components/pyramidic_bench/CMakeLists.txt",
+      "sha256": "ef562570e21004d00cdb7c831d143c03b1841603b78b7c9d7178cd04504d29d0",
+      "size": 768
+    },
+    {
+      "path": "./components/pyramidic_bench/pyramidic_bench.c",
+      "sha256": "00b8a5e5eed1f5f00f557574127f6aee43f8b3eb4b1a0a1887f54b896c0ebd99",
+      "size": 8869
+    },
+    {
+      "path": "./components/pyramidic_bench/pyramidic_bench.h",
+      "sha256": "8ee586b8173205997161b742a98708cd8cf795e3ab615b49f04be42f2209df25",
+      "size": 6133
+    },
+    {
+      "path": "./components/pyramidic_bench/pyramidic_bench_esp.c",
+      "sha256": "476ac887c4508d9b07ea18d2e6dbaef2aa8a10ee11cb12d1252067e4f9482481",
+      "size": 7401
+    },
+    {
+      "path": "./docs/architecture.md",
+      "sha256": "96f149ba225df1b7a2c59cccfd9507914515189315bb4b5b124c8225cfbd65d9",
+      "size": 16625
+    },
+    {
+      "path": "./docs/claims-evidence/README.md",
+      "sha256": "91fe251163eb33fee530c4e66380c1223b1aa0fbe1fe414cd4835507dbce2420",
+      "size": 17886
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_16k_stereo/summary.txt",
+      "sha256": "df690c49e748c5c2b0360ea6c705c26db6d140e2d41476e0c2d96c1b2ff0b3db",
+      "size": 2523
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_16k_stereo/verify.log",
+      "sha256": "b7fed6621e32fd974e528df9eaf52848d13460f7a512f9475151c7d561166ed6",
+      "size": 950
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_22k05_stereo/summary.txt",
+      "sha256": "8a291bfce98f18248b8e142911ddbe17fe64d59e9dc6cb3748e81e9da188d740",
+      "size": 2553
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_22k05_stereo/verify.log",
+      "sha256": "6d14acaffedb60727710f7a62612726e0f98ae9bb938b45649c7a9703f29ae89",
+      "size": 955
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_44k1_stereo/summary.txt",
+      "sha256": "d33b6ba40c63420e925fccaf67ed80f0ad6213769dcce06131e4e237c42c764d",
+      "size": 2498
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_44k1_stereo/verify.log",
+      "sha256": "756989205a353ab8997bbb8a89fd7a7e82db3975bc68922c781f2376d86b8eb3",
+      "size": 951
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_88k2_stereo/summary.txt",
+      "sha256": "1e0757eaab95ec1d7a22a529b2adcfb02243d592a95860923ffcb660607cb764",
+      "size": 2597
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_88k2_stereo/verify.log",
+      "sha256": "19fe794e08dc7cb97b0b2068b73da2c039531d2c90572b2cf7f40b6aa909dca4",
+      "size": 949
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_8k_stereo/summary.txt",
+      "sha256": "a42491c3b3c664d9307a7a2af87377454e5b3c0589b6e21e1b60a70dedf75fb1",
+      "size": 2503
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_8k_stereo/verify.log",
+      "sha256": "6e3a475832a27d66bbf6ed7c3ce441f0653f9203786c0cdf4f06f1a3f7752fea",
+      "size": 950
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_96k_stereo/summary.txt",
+      "sha256": "b737cb34290f7630b0c256e1c40570b7c075e041bbf38cb6b6d144d1a4857b2b",
+      "size": 2733
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_96k_stereo/verify.log",
+      "sha256": "ec5214d6e6e665a5064802d26232ec6f4b050346debaa313917e014b692aff75",
+      "size": 949
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_16k_stereo/summary.txt",
+      "sha256": "b9db0d8267ef267662493662a2be890c733342aaae253bfe0c41ff19fc2c3e2e",
+      "size": 2891
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_16k_stereo/verify.log",
+      "sha256": "9cea513bffce1eaf1c3fc386e8b50f4b36f2388e6f63b07bb12e2d118d6fb1b0",
+      "size": 960
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_22k05_stereo/summary.txt",
+      "sha256": "d69b289e7c62ae70ef767b029c15a187fff5972a7fb0a2ff0131dccffb3b2738",
+      "size": 3099
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_22k05_stereo/verify.log",
+      "sha256": "341e035e3285353b4f705a4091c75a5f090bbb0fd37ed2e1000dc2b861f25032",
+      "size": 963
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_44k1_mono/summary.txt",
+      "sha256": "2dddce0dc2db81e10352ed07080d9abb44bf34b03e59d3acf3bb097169895d94",
+      "size": 2752
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_44k1_mono/verify.log",
+      "sha256": "31d3ed0c8b18bba5ebffad44e14c40e2736c109336562176014b2acf453f3fe3",
+      "size": 955
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_44k1_stereo/summary.txt",
+      "sha256": "b6042fc625b2d66186e80cca4a0fee9ea1f64b89e3834fc0415236e1c7e22598",
+      "size": 2762
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_44k1_stereo/verify.log",
+      "sha256": "b78a355ed80b5279a3728136c5b36a0b23d597f9dd32508a067451aa2bea3a8c",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_88k2_stereo/summary.txt",
+      "sha256": "e687515bdb75c0e842740b47c2ef0ec5622fe11c94b7499dd2a64d19bd5d2754",
+      "size": 2579
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_88k2_stereo/verify.log",
+      "sha256": "e2606966bda34958d4cef6b561c3ccd2abd3046fe4c48b02cdc5ca9885f4916c",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_8k_stereo/summary.txt",
+      "sha256": "d52342a565777bb47c5f546aac0dc2c3713657a752371c85a5bc421e1484a104",
+      "size": 3155
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_8k_stereo/verify.log",
+      "sha256": "7f91a3b880af6165167c7109d53e1d2668f2ae3ce1f6517fd8211fd1d79d41e7",
+      "size": 959
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_96k_stereo/summary.txt",
+      "sha256": "9aab46641ddf9e2a891ae9f7683cc7d43e1fffc86f6305246ceb0338eab597f9",
+      "size": 2763
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/aac_long_96k_stereo/verify.log",
+      "sha256": "70833f55084c84051309788ee1b4eded5e5aa6d0afa017276b6fc63adfa6c777",
+      "size": 956
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_48k_stereo/summary.txt",
+      "sha256": "404f237853cbb8f2233ba8ddc5a75c319ac11266b14d9e588cca6931db2f5eb9",
+      "size": 2792
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_48k_stereo/verify.log",
+      "sha256": "636ca32826674a3edb15b19215056143535bef100f1ad03a4eb9a9bceacc6ab5",
+      "size": 951
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_long_48k_mono/summary.txt",
+      "sha256": "74e9b3797d01e20c96065024a56f64d905c25c1cc1cf2b1665124bf81d23af35",
+      "size": 2862
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_long_48k_mono/verify.log",
+      "sha256": "e327a8479d072e635e58dca43ee2d4acace273a4ea14b8d3c7c2477e4a209ec8",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_long_48k_stereo/summary.txt",
+      "sha256": "38481065a0d221e4191c45db6de3e66a0aa75f4a10fbed91c16981ed5b239b0e",
+      "size": 2821
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32/opus_long_48k_stereo/verify.log",
+      "sha256": "31c72db47b4be4d16290945220776b4590e8c8726fdd7072b2477138b6218ac8",
+      "size": 956
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_16k_stereo/summary.txt",
+      "sha256": "508a96b1b65a2cb5fc9732b0d17e0c5308091f11a61ba7cd9fb75be674e2d6e3",
+      "size": 2473
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_16k_stereo/verify.log",
+      "sha256": "1a72793cd7bfa3c6b1974ef19a4bb6ec9805af8ca80a8913632b1895e611e73a",
+      "size": 951
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_22k05_stereo/summary.txt",
+      "sha256": "959224828a4d9cb79cc6f62e6be0aa1a5869b85eef333dfc32211ac3334a2a02",
+      "size": 2496
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_22k05_stereo/verify.log",
+      "sha256": "dd63d084bb9db7cbe537b79a79d7aad1b2de42487a2ffb96dcaf696002d99fb1",
+      "size": 952
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_44k1_stereo/summary.txt",
+      "sha256": "3aa44dfda282340dc2ad44d87fcb1b4a59f1c575e4e1ac423c0077d7684c2afa",
+      "size": 2495
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_44k1_stereo/verify.log",
+      "sha256": "ef0a7a3727217da7a50fa62eed583e9d8d8d4ceffd3fd484f17a82f8ce0f1be7",
+      "size": 952
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_88k2_stereo/summary.txt",
+      "sha256": "7e8cbf34913efe0df6c5a3c75381ca0195b303c390231c4bf81bce0336842f97",
+      "size": 2782
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_88k2_stereo/verify.log",
+      "sha256": "de2bfc67b569482878bdabe3c17a5d70eac73e36491de6952b51d0eeb4ab5bf7",
+      "size": 953
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_8k_stereo/summary.txt",
+      "sha256": "47a1fe9acfa08efb23a7f8649b25f802bc4e49344db4cf4a9f1dd3afb1bee48c",
+      "size": 2500
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_8k_stereo/verify.log",
+      "sha256": "da4fa7546806ec1a2cbf8f438d9f51fc1ebc913f8cf39907fa872d6a944e545e",
+      "size": 952
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_96k_stereo/summary.txt",
+      "sha256": "a905dc6cb5e74a72c1a80962d8b749fd0467e2ba905d617db8b283c6e624bfdb",
+      "size": 2544
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_96k_stereo/verify.log",
+      "sha256": "2dad483eca7d651bf8d4bb5dfacbb957b4e6165341d1e95cee9383042473125d",
+      "size": 953
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_16k_stereo/summary.txt",
+      "sha256": "af279fe1ed28f0d686d5dcea947c9c88ccf5c57c1bed3b90f8036cd017d0d7e5",
+      "size": 2692
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_16k_stereo/verify.log",
+      "sha256": "bfea86ae271e782b96980a96a2a60dec3360862edbbaabcca3df3fd11c1d7941",
+      "size": 959
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_22k05_stereo/summary.txt",
+      "sha256": "26c2e339d617ecf6d818f933d69fa447cf4257f6c2ab7875aca271c6f4a88b8a",
+      "size": 2714
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_22k05_stereo/verify.log",
+      "sha256": "98749b34ecac6fd42df242d1d9d14567c0e336a25d849baaafbf9be9f6721043",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_44k1_mono/summary.txt",
+      "sha256": "4e495c89c6a7a0d8bbca10d71badb3267f4f4c2311b880b3b08e6c011ed6f99c",
+      "size": 2566
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_44k1_mono/verify.log",
+      "sha256": "b6d7bd28a94ed76a06720b7985dd6037d02a76012c1d596bf4d6bafc26d5e97e",
+      "size": 959
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_44k1_stereo/summary.txt",
+      "sha256": "46910be24c16208ba647e113622e7942fb07e37c4a58445f45614452bfb7c1df",
+      "size": 2525
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_44k1_stereo/verify.log",
+      "sha256": "fb0ea888c00669ae1b769c03503954461ab5337f8684f6497c543390f6a15e8f",
+      "size": 960
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_88k2_stereo/summary.txt",
+      "sha256": "33e75afcd9bc9d2fdcd8f059737e6f804418afdbc310698d9c1707b0e0d7fa57",
+      "size": 2625
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_88k2_stereo/verify.log",
+      "sha256": "c6da08b7ce9d2b7033c88def21ff472514da9e87a6f98de8e92d81cb66e53b20",
+      "size": 960
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_8k_stereo/summary.txt",
+      "sha256": "9755f620f6f50328d077b30c2c79304a20bc25829a99eebd017106b4c9da0543",
+      "size": 2917
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_8k_stereo/verify.log",
+      "sha256": "3254d4fa8f1d03803553deff3abfd0aa5988a1f851b9b9a855de5ba84c7592ff",
+      "size": 963
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_96k_stereo/summary.txt",
+      "sha256": "0fcdf596b7a0d4cd8281f28e4e960d1b08fa42b9d0b3dcf9361bdeab6189f4fa",
+      "size": 2666
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/aac_long_96k_stereo/verify.log",
+      "sha256": "d52606a9a0d2e6001a34667d6837678aadfd8b1cd31a2e65bb760553819f0a13",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_48k_stereo/summary.txt",
+      "sha256": "cd3490466abfcdab3868ed0b9ea82470c59384db2ddf7af29ff71f98e27bbc72",
+      "size": 2889
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_48k_stereo/verify.log",
+      "sha256": "f87b6abf8227619876b28e8a519c72cf91514f59abee57587206c1503159ee3f",
+      "size": 956
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_long_48k_mono/summary.txt",
+      "sha256": "ac3b03149127dbf127afae7fefe2a47da9337dbbbb813304e34527c3b49cc2b2",
+      "size": 2717
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_long_48k_mono/verify.log",
+      "sha256": "b6ef68c46f84404c5f4b0ab66a599b808cf1d3e86b8d43041bab901991b1e9e8",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_long_48k_stereo/summary.txt",
+      "sha256": "5dcd45613ca8cf42fb2580068dee68650d2fa7ec7a456143fcb6500b4954f1ca",
+      "size": 2870
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c3/opus_long_48k_stereo/verify.log",
+      "sha256": "a76d1efe8014871d1e98ce84c36e9987906e51c0f4f44faa39f7bb67282473e3",
+      "size": 962
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_16k_stereo/summary.txt",
+      "sha256": "7d40ded37b8c92b9f9dbfe2272c88692854b673573d6e94855edea52759b7c5d",
+      "size": 2489
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_16k_stereo/verify.log",
+      "sha256": "0997130d32a2ade17efa9bd383bd278ade7f1e64378766a1a2e63a70065c35db",
+      "size": 959
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_22k05_stereo/summary.txt",
+      "sha256": "b6b9d12482c9e41278e609060ecb2edef7d7f27abc0d8ef2cd8b19fcbd97d5c7",
+      "size": 2552
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_22k05_stereo/verify.log",
+      "sha256": "48d3197362728f046dc321b6df6071f53dda77c4ca83d94dd1878283073d833b",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_44k1_stereo/summary.txt",
+      "sha256": "2689df1d912a58e9ddf71ce75f6a2266477047a3fcac6e77e93bb814e2a24b09",
+      "size": 2505
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_44k1_stereo/verify.log",
+      "sha256": "e7a1cb20c0cf4ea47aff0cf9889d3fd7448d9776350fe0acdf62be75c98edab0",
+      "size": 957
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_88k2_stereo/summary.txt",
+      "sha256": "18e2a5b207c56f38e9fc45a7870b8c955c42f16b26d5b6ae838cf3246c5b7ea9",
+      "size": 2557
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_88k2_stereo/verify.log",
+      "sha256": "6fee9aaa561b0a5f432a78c2509f40242e7608fa07196430317cb5a74767c4d2",
+      "size": 957
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_8k_stereo/summary.txt",
+      "sha256": "2bed7532391b801eae9c2c73d7f633c60913662148454e1139ff0654300398e5",
+      "size": 2509
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_8k_stereo/verify.log",
+      "sha256": "7e222fc141e77cd6df2550a56c7fc35b56abd4ec2a00704acc8125c0b4f40a0d",
+      "size": 956
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_96k_stereo/summary.txt",
+      "sha256": "68009cd1604bbebfa7fafa2c9366f3b7b6a5d9062710c603d419a689b1965391",
+      "size": 2552
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_96k_stereo/verify.log",
+      "sha256": "018fcbfa15e635c2abc6b08f89166ae724dbcb62c9f5bfb36942e9b9b79765cc",
+      "size": 954
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_16k_stereo/summary.txt",
+      "sha256": "69bc675fdf1221ee7c98ad4f2bc2d6cc898733002af79a34f3b2d77c019360f4",
+      "size": 2747
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_16k_stereo/verify.log",
+      "sha256": "9d27b8fd52887b4e7bb254f5e11efc36aebe4ba3c0190dd026205d4edda7bf76",
+      "size": 963
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_22k05_stereo/summary.txt",
+      "sha256": "166026ff44fbb84345f836be3e502dd069c3bc646254faf49fceb6d7c31f3efd",
+      "size": 2723
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_22k05_stereo/verify.log",
+      "sha256": "f23f5baba46157b0a941d96c73150ab66209f837b98c866b9ea16641f57d2f8f",
+      "size": 965
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_44k1_mono/summary.txt",
+      "sha256": "cb17620f45579eb9dae6d9eaac2dff9bd2493efe5b28c76791f8e7b4929a0bc0",
+      "size": 2525
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_44k1_mono/verify.log",
+      "sha256": "610ef42e66db9445d46603ad7062305be3040a0e63fc7054f42d5d31822c3467",
+      "size": 962
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_44k1_stereo/summary.txt",
+      "sha256": "8d4985eaf5efa3839a6a71d460d0b3e7056de7f358e205b8ba43d1d4e3443254",
+      "size": 2628
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_44k1_stereo/verify.log",
+      "sha256": "1265d5b2c4389f3eaeab749987e436890625cfbe646d014d814ec00912dc9992",
+      "size": 964
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_88k2_stereo/summary.txt",
+      "sha256": "e7cc18013e314c1a1a9b01df8e767a087e633e8c2bb152c536dcdb50223093de",
+      "size": 2633
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_88k2_stereo/verify.log",
+      "sha256": "068ff99dfa3c162e18ee934732c9481e5757b61e09bdd05ffc4338e52e00c5d9",
+      "size": 964
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_8k_stereo/summary.txt",
+      "sha256": "fde4468d70d97186e683fac1468a95a6c127e9f35457389aa2f95ef06604d871",
+      "size": 3114
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_8k_stereo/verify.log",
+      "sha256": "8fbe89538aabc19aebdaadfb5c55897ebd59d8cd2734a4b1109324b06fe2948b",
+      "size": 963
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_96k_stereo/summary.txt",
+      "sha256": "62aab176d890f8de6e0c7f9746ec48440f676f6d6ac43b182a107d1286ef75a0",
+      "size": 2675
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/aac_long_96k_stereo/verify.log",
+      "sha256": "ca985f3dd38b70f0d6a078443d91bbd3b761b10a5224aca813ae1e7d2859c158",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_48k_stereo/summary.txt",
+      "sha256": "a3a20923a717ea759280828a855c1a19a2235f50e09c1100ad813cc79bfa06f3",
+      "size": 2846
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_48k_stereo/verify.log",
+      "sha256": "57bd171c32036729b600b57f895a58867525f4bdb7c6c9ed8185a13f88321ac8",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_long_48k_mono/summary.txt",
+      "sha256": "b4b2397f6258d5a67e5e59478e46864f744a1fb7e93627d8fd5abd94098f7020",
+      "size": 3111
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_long_48k_mono/verify.log",
+      "sha256": "b9e66248c43273cd692124cb4bf1e214ab7e667c941a4c4218234bdeda72ee37",
+      "size": 957
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_long_48k_stereo/summary.txt",
+      "sha256": "54586e9a0d3a146c15283adbb1d934f468aef1889747f0b20fc5615573b01e12",
+      "size": 2831
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32c6/opus_long_48k_stereo/verify.log",
+      "sha256": "fe6b63a199d4ef252618989f8414423505c8ba30ea369b978602ea672e23561b",
+      "size": 963
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_16k_stereo/summary.txt",
+      "sha256": "d6ab0b269c54192ab8b8c273b50c578f112f7635295f6ff1a4a84241cc9416de",
+      "size": 2599
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_16k_stereo/verify.log",
+      "sha256": "a33074fe8571673dd00e3c5b2411403678f05862582026f111f87ae6213e6886",
+      "size": 940
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_22k05_stereo/summary.txt",
+      "sha256": "4a1afdf2e158b542b453cd9b878fb9d5cc37b94603f8a10fcfa4eb15a09b8d07",
+      "size": 2491
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_22k05_stereo/verify.log",
+      "sha256": "e9f8f12499879b8e8c7a033b0206bfc28ef654e62b1eaa9ca1533101a235abd8",
+      "size": 941
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_44k1_stereo/summary.txt",
+      "sha256": "f76340e84c4261d0bb30a48367adf42170fd478e77bfc3803c1c7f3d114b680e",
+      "size": 1064
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_44k1_stereo/verify.log",
+      "sha256": "3c91b5c4395885f7750e589bdeeccd920e25d13ddc05365407faab422b9318da",
+      "size": 743
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_88k2_stereo/summary.txt",
+      "sha256": "c91c62844f2ad550375a160eb1d3a2adaf7e5097d28e09b80c1f4d36295b2e69",
+      "size": 1062
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_88k2_stereo/verify.log",
+      "sha256": "9255f1e3063e100eceae1d281c454d720e5cb0c61c884bd079511e7cc4e8afa6",
+      "size": 859
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_8k_stereo/summary.txt",
+      "sha256": "58bbd67e8acb2acb6cca263e94c41110f8f4967ccef103c652f8e91cb9d8fe82",
+      "size": 2442
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_8k_stereo/verify.log",
+      "sha256": "d3d99ec706a86ad57ad7a61dc28bb2594edcda49ce4f1fe820c02d5af545445e",
+      "size": 935
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_96k_stereo/summary.txt",
+      "sha256": "12803890988f482d4fee9b5c8f56f95d75bdd219df055ad95bed5a9cb52fc61d",
+      "size": 1105
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_96k_stereo/verify.log",
+      "sha256": "3020dbb251ffe63da448fe4a29431757173af3ece97bb0466c83767c8918e7eb",
+      "size": 858
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_16k_stereo/summary.txt",
+      "sha256": "d579eea9e1939d79536e4bea92cd233ab610e975e6f40958958c38948154a576",
+      "size": 3210
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_16k_stereo/verify.log",
+      "sha256": "bcb3e0adc545473069f7f52bf97b3170c5bfd65722c743822ddcd25b4c39d024",
+      "size": 948
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_22k05_stereo/summary.txt",
+      "sha256": "b26a6d28914fc6934f916b493137bfd7c3dc6033e626cb5e633c471bd5f58044",
+      "size": 3087
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_22k05_stereo/verify.log",
+      "sha256": "a980636fe7b7a4fe29e3953dd55626df34bc64660470d5275675f3985102ed89",
+      "size": 949
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_44k1_mono/summary.txt",
+      "sha256": "52d23513e4de352ed2e9d1151fc39bb253d271a266d1bd65be394786fac4b195",
+      "size": 2740
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_44k1_mono/verify.log",
+      "sha256": "4e0a65b6ed143a4ad8ce64bd07ef09cd9d893a7cdbc43e5efa6512a107bec5f2",
+      "size": 943
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_44k1_stereo/summary.txt",
+      "sha256": "8d72dbe734da69aa1b5707808c1cabc17d57e40014643ca398b8ac98aedde8fd",
+      "size": 1310
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_44k1_stereo/verify.log",
+      "sha256": "a7bafbe8b8b7544cc178fec27ba87316d09683021cfb21270b732712f1174eba",
+      "size": 868
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_88k2_stereo/summary.txt",
+      "sha256": "44a85170631ba204f1ebc452ee4b7918bb86999dec29add2b5c162e2315395b1",
+      "size": 1171
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_88k2_stereo/verify.log",
+      "sha256": "8317d6ea9e4cac62eb0f066a7f159ba7a7a8d17da96c508ad8633f4d0fdf2a63",
+      "size": 865
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_8k_stereo/summary.txt",
+      "sha256": "42a4369b142ca2dac9b42fe836a2910dd868008a0ac9f8b4343454f63e6bde61",
+      "size": 3189
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_8k_stereo/verify.log",
+      "sha256": "40cba2e95d028c9988406615162214497bfb71543647f5bccb5d5ec1a82e36e9",
+      "size": 947
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_96k_stereo/summary.txt",
+      "sha256": "432069cc8939b6cba615c71665dfe4e1aabc18b6b34872545e29752ab3d313a4",
+      "size": 1168
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/aac_long_96k_stereo/verify.log",
+      "sha256": "a629b8881649a91437a58b3c153b61c9cf235250cc5996632cee1e8698a122af",
+      "size": 866
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_48k_stereo/summary.txt",
+      "sha256": "01cc088f13d5969b10f77ba485acaf9930d92ce3596bd67105370b5a66dab475",
+      "size": 2730
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_48k_stereo/verify.log",
+      "sha256": "0b686152d0405670c309a41387f7a6d8c5cf0b78894d30d5cc151a03e334023b",
+      "size": 949
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_long_48k_mono/summary.txt",
+      "sha256": "1ed0894b47fe83a8faff7777e1e6818aa09576bd50e9e82fb8d3cd5b31e95fdd",
+      "size": 2702
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_long_48k_mono/verify.log",
+      "sha256": "82b929542f099404ef0cbdfc3732c3d6dc06972afe33e7157a2b18173d5849f8",
+      "size": 942
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_long_48k_stereo/summary.txt",
+      "sha256": "46e9cc44617224226da278b8a5f5a88d312c7ea0f1709cfced9fc93988808600",
+      "size": 2759
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s2/opus_long_48k_stereo/verify.log",
+      "sha256": "90a8432089f6c81d0a570a09956f25ed80b9dcab093695f2ca39d2b645220f59",
+      "size": 944
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_16k_stereo/summary.txt",
+      "sha256": "3aa5c9fcbea79ba381fd6ef3346527981feb71e53271db27356ce144c4198f10",
+      "size": 2440
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_16k_stereo/verify.log",
+      "sha256": "c9cdcbb6e9c36650d5fd3ec4bb09542d7e2446df37f90bb0cbbd4c08865d4c3d",
+      "size": 957
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_22k05_stereo/summary.txt",
+      "sha256": "6a86f0e147dcff0dc57be8ae5ee6174765e443dc062ea562c88f76c07a1befd6",
+      "size": 2557
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_22k05_stereo/verify.log",
+      "sha256": "27583650243b741a6334a2ae24a307e9d68f30363f1e4821ec586d11d85f666c",
+      "size": 960
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_44k1_stereo/summary.txt",
+      "sha256": "e87381261f1f74f3df7842de27fd316d84271095c27443afee1b948fea3a6041",
+      "size": 2547
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_44k1_stereo/verify.log",
+      "sha256": "35591d97cca16c368d7295d6767b0b166ab727ac48c332aa67402b7d7efe0cfa",
+      "size": 953
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_88k2_stereo/summary.txt",
+      "sha256": "a01b57805dd65ae4696c24b5814cc679cfcdd728b2feb587830e510f694a9efb",
+      "size": 2550
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_88k2_stereo/verify.log",
+      "sha256": "43826621e5b554dd5f7c19ed5abfcae2656ef1d9c784f6e84201d30631077b84",
+      "size": 953
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_8k_stereo/summary.txt",
+      "sha256": "1c8b92b56d3e04a612a54a599b0b469b4316c294cc1b194ebdef9757c4c52a8a",
+      "size": 2507
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_8k_stereo/verify.log",
+      "sha256": "7ad442e1c8967ed10cdf7e0a90226b1fb74c44b1c3e7338e7dd124f8f5f2676f",
+      "size": 952
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_96k_stereo/summary.txt",
+      "sha256": "82d5e93b0d3ea3cbfb6507571ca82cc1bd731d64d5afcd7affb451188129a417",
+      "size": 2639
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_96k_stereo/verify.log",
+      "sha256": "b07fe6b5fa3d23459664f30462a7ae997ecb525683b5a5369cec6ec428a27f26",
+      "size": 950
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_16k_stereo/summary.txt",
+      "sha256": "95c94ffaee54c012901df867a28abb19eb93b596ec6c2adfb5c28f3038e54015",
+      "size": 3227
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_16k_stereo/verify.log",
+      "sha256": "262850ed2a45e432f45fc08d05466171413cb683e99b894d9d7c9bbb0decbb03",
+      "size": 965
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_22k05_stereo/summary.txt",
+      "sha256": "e7ee466e10a253b841a89fd66346127b246afa94dd7f1eed211c3e4d3344f494",
+      "size": 3296
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_22k05_stereo/verify.log",
+      "sha256": "1504a2f04867f629bfe2da2c8d135fe36b7de09623dba3c8679b48332cc4696c",
+      "size": 966
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_44k1_mono/summary.txt",
+      "sha256": "52ebf1736de4efe8dfaa87617eb8114afbef9226da37b196586b58b0b4184771",
+      "size": 3191
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_44k1_mono/verify.log",
+      "sha256": "f8079e809d6f58210d3810ebbbccef0b7e662134c23efcc3825c742c9ef0c8b6",
+      "size": 962
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_44k1_stereo/summary.txt",
+      "sha256": "b85efd879a230aa6084b814f7048fd45412855e0795ceebee3c52b59cdaa8f92",
+      "size": 2952
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_44k1_stereo/verify.log",
+      "sha256": "3776bd34ff47a81bd17621d3684f9ffbb607322922432c13345f2e805ddc415c",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_88k2_stereo/summary.txt",
+      "sha256": "5c38edd5980294e1e39b73982c404572a6f3505b3b3cf5d052e8ba5146a24250",
+      "size": 2722
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_88k2_stereo/verify.log",
+      "sha256": "7723ac21f306e651f07d55d499478fdb69768073121e1aeabd4ee2b78a053afc",
+      "size": 958
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_8k_stereo/summary.txt",
+      "sha256": "abbe242139e13dbe666d2c0653c1d4ea0025942ef39aee16822c25836dc7e88a",
+      "size": 3253
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_8k_stereo/verify.log",
+      "sha256": "b76b77c9a42d586256b156bc62d071ae22358ce037fd04fcb206438b0d0e092e",
+      "size": 962
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_96k_stereo/summary.txt",
+      "sha256": "d5ef51c4b2ae43f9768c53309460eba0203df128d28553ed71774f15a38d8e03",
+      "size": 2529
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/aac_long_96k_stereo/verify.log",
+      "sha256": "03533cd6b3e3791e9e135fef0d392640ef7097650567ec0be8cdd45576ba972b",
+      "size": 959
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_48k_stereo/summary.txt",
+      "sha256": "26bfcc12e979dda11f74d6aa3589f74645a5766b5573b6320faf8d5a6e5488a2",
+      "size": 2651
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_48k_stereo/verify.log",
+      "sha256": "999c1f3764b06ef978b5fe2ae358bf3af978346fb591b7f3ac111b35de1bf903",
+      "size": 953
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_long_48k_mono/summary.txt",
+      "sha256": "bc6886b92d612cc724694f3276ecb919cf89f116c7562403c03929f3143e4229",
+      "size": 3010
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_long_48k_mono/verify.log",
+      "sha256": "b4253f1ec7a35956b0c671b1ef3453a1cd110fa8c7648fc4beaea9fce9526242",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_long_48k_stereo/summary.txt",
+      "sha256": "4d75ff585e3c86450c3beca8b56868f0f8b3714568ec8e555afbcfd25c5d174b",
+      "size": 2777
+    },
+    {
+      "path": "./docs/claims-evidence/cells/esp32s3/opus_long_48k_stereo/verify.log",
+      "sha256": "a778ba68051401dbc31551a2c6f70d776decc4234c36ffadf6daae0408035466",
+      "size": 961
+    },
+    {
+      "path": "./docs/claims-evidence/memory.csv",
+      "sha256": "913491c06de966c21e88491e9aee4071ba3ce046fb91ba63505fa590a7389bc2",
+      "size": 514
+    },
+    {
+      "path": "./docs/claims-evidence/throughput.csv",
+      "sha256": "d7d0bbb8a3630032d126aaa1cf758e2424d41a7682b7dad55118256f87b557cc",
+      "size": 18265
+    },
+    {
+      "path": "./docs/claims-evidence/time-accuracy/findings.md",
+      "sha256": "572b617bcac3ed7f0275038caf26e2929a9d139fc0498615f117997b0e6136e7",
+      "size": 1597
+    },
+    {
+      "path": "./docs/claims-evidence/time-accuracy/marker-report.csv",
+      "sha256": "efc90a385e91bbc0ba2a2b4d63810ecc06bd5c7fe63c0488b77b54d4171c799f",
+      "size": 5573
+    },
+    {
+      "path": "./docs/claims-evidence/time-accuracy/rate-length-check.csv",
+      "sha256": "6d7c1e0ce2f683ad37d6b6bf774486664a8d894309f66b46155facd35ad4f08c",
+      "size": 11016
+    },
+    {
+      "path": "./docs/claims-evidence/time-accuracy/rate-report.csv",
+      "sha256": "d44318fee2800feed7b7db8e93e27a103c7689dc9c036a742d1329845d412c52",
+      "size": 10948
+    },
+    {
+      "path": "./docs/claims.md",
+      "sha256": "69b54ba84de3ee67445f04b989f46109cbda0141c467f9aca37ea8d9071eaba7",
+      "size": 14732
+    },
+    {
+      "path": "./examples/microapp/CMakeLists.txt",
+      "sha256": "f3eb1de265069c4acb8abf16526e7722f0564447d8c5c716cef090691a001234",
+      "size": 1198
+    },
+    {
+      "path": "./examples/microapp/README.md",
+      "sha256": "1fe5b22289a5dc2da0f949306bef441430ea04813e8ba87081379d25d7fb6d50",
+      "size": 13166
+    },
+    {
+      "path": "./examples/microapp/components/audio_board/CMakeLists.txt",
+      "sha256": "8ed80c18d9c0ac0b13f24b8fb8e8176bb963d55aaeb53cb05b5c5f0615abcaf9",
+      "size": 491
+    },
+    {
+      "path": "./examples/microapp/components/audio_board/board.h",
+      "sha256": "b40992299b791af3e6a533c8b398063ecbf09784546422e7f91cf7ba4bcfe949",
+      "size": 550
+    },
+    {
+      "path": "./examples/microapp/components/audio_board/board_pins.c",
+      "sha256": "ec8292264d161b95d349ae393349168cd79b8ed8ec3377a77c11597c9a653a15",
+      "size": 2752
+    },
+    {
+      "path": "./examples/microapp/components/audio_board/include/board_def.h",
+      "sha256": "f373985d8a57a8d7dae85878e4b7ae5877e4925cfa944a91420622c3dc23ef16",
+      "size": 621
+    },
+    {
+      "path": "./examples/microapp/components/audio_board/include/board_pins_config.h",
+      "sha256": "d8b0bd5162ab6e52dc5197f410b64d7c3fd90a5b9d51d1df7e493b63dcb59b29",
+      "size": 1406
+    },
+    {
+      "path": "./examples/microapp/components/pcm5102_i2s_stream/CMakeLists.txt",
+      "sha256": "00434ee9a4a0c2d312652eec6847d6d626b093a08c8c2ea6055d909819d69f56",
+      "size": 213
+    },
+    {
+      "path": "./examples/microapp/components/pcm5102_i2s_stream/pcm5102_i2s_stream.c",
+      "sha256": "3c82304345ec78ec541c2b04197cd822f2b5434b5e22ec29179199c5a05bd07d",
+      "size": 13118
+    },
+    {
+      "path": "./examples/microapp/components/pcm5102_i2s_stream/pcm5102_i2s_stream.h",
+      "sha256": "21b88069c2133a82a8ebfd803d68936297a1603015c23e4f7d05bd4a7fbe679b",
+      "size": 3986
+    },
+    {
+      "path": "./examples/microapp/main/CMakeLists.txt",
+      "sha256": "da9245c3c5debe2e1bd18df8d9a754f16a10041fecaa6a2667402ce10f37c15d",
+      "size": 3330
+    },
+    {
+      "path": "./examples/microapp/main/Kconfig.projbuild",
+      "sha256": "0df510b19a4bbb50f953f19fc8e10b52533a7d33f3646c133b7f480df272895e",
+      "size": 8343
+    },
+    {
+      "path": "./examples/microapp/main/measure.c",
+      "sha256": "c88789d64d61b26ac9bbf875d28f1a7b99e10ceeeb341d59c110cdcf66d96228",
+      "size": 45684
+    },
+    {
+      "path": "./examples/microapp/main/measure.h",
+      "sha256": "66eaea73c05278dcce1ffb2414154710ad15a958ad41a885b8a65d32bdca6c2d",
+      "size": 2638
+    },
+    {
+      "path": "./examples/microapp/main/media.c",
+      "sha256": "e19afcb29c20b3618907dc880548fc4d3143007a0c9dc7df30b19b85574eb482",
+      "size": 11814
+    },
+    {
+      "path": "./examples/microapp/main/media.h",
+      "sha256": "be0ca578a7238e6ddb81db99afaf8df5b487d1528d3ad5740551e4c44efc2c39",
+      "size": 1728
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_16k_stereo.h",
+      "sha256": "013c6acd08df42a652fd049f535810d58921e0c834beb924311fc79d25f7d7fe",
+      "size": 1597866
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_22k05_stereo.h",
+      "sha256": "1b8547f44c51138160b03cbfed92baf63484efb680a4684402486112c20d1c30",
+      "size": 2087914
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_44k1_stereo.h",
+      "sha256": "699e9338fec93047f3b3e417a07fa985d8bb7c37f7e748545e6d0950673fabf7",
+      "size": 2311355
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_88k2_stereo.h",
+      "sha256": "5b339a4b6c61ff7e78324dd6e46e19ecf15c23c850a09a0ebe294983b682a088",
+      "size": 2361623
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_8k_stereo.h",
+      "sha256": "ec6c7aeb0c0a35d13013f01cfd1cb2066b8d51d2e2ae188abd3441e3007ac641",
+      "size": 806609
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_96k_stereo.h",
+      "sha256": "911883778bfe3842db1a2efd5c5826f165f81a8e9de0dcd9c5f6f618517a6eb3",
+      "size": 2372912
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_16k_stereo.h",
+      "sha256": "64d75ab09ba1e1b04130d729aa487ce1d84cac2488ffd5f3b796d7f2e8e8a114",
+      "size": 6688618
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_22k05_stereo.h",
+      "sha256": "4be1c541c598082679f44caafefb7148190f721a4dfe956cd72605c5983f697c",
+      "size": 8782220
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_44k1_mono.h",
+      "sha256": "dedb85a586b563685d14b58b8565ef2daad84ea6e786a91bad2950155c1d91f3",
+      "size": 9640721
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_44k1_stereo.h",
+      "sha256": "dcb90523c0d7113e34bb1af349d41fdbd340836008d3297c377c7a800e63f309",
+      "size": 8958865
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_88k2_stereo.h",
+      "sha256": "835d92dcbf86dfa8bced32f3f188711419a48fec1ea9d0edfb740d23e2451e60",
+      "size": 9174753
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_8k_stereo.h",
+      "sha256": "17443ddaec5c7c16f814eccf17b1cb0223739aaafe935b74a9fa42a17b46cfe1",
+      "size": 3514508
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_aac_long_96k_stereo.h",
+      "sha256": "f00758dd66f894bcc945482fbed1a4bda83c8762883d1ac0d3763320fffc6fad",
+      "size": 9246276
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_opus_48k_stereo.h",
+      "sha256": "b6be251a6d706e3defb5634bebbb53ae20ca5b8423fbc28e4520f5c782308992",
+      "size": 857187
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_opus_long_48k_mono.h",
+      "sha256": "1a7be50e31e9b46854ce990b29e2ba182e06717f89c7619ff64c34bebf4a0a9f",
+      "size": 3184040
+    },
+    {
+      "path": "./examples/microapp/main/media/audio_data_opus_long_48k_stereo.h",
+      "sha256": "0935fa1cfd15949e243408a80c81a60489069bf68bd0c6195958cc55d60a608b",
+      "size": 3146804
+    },
+    {
+      "path": "./examples/microapp/main/media/flavours.json",
+      "sha256": "06725bf9220c5b1dc8bb573ed23062c399dcbfe90a45fc9a5adf1c3640c8faa4",
+      "size": 5755
+    },
+    {
+      "path": "./examples/microapp/main/microapp.c",
+      "sha256": "d7bcbbc52ab3c595d1517d9c7f778db576def339069295a4a9374cdf8bd89e45",
+      "size": 4193
+    },
+    {
+      "path": "./examples/microapp/main/opus_hot_leaves_plus_fft.lf",
+      "sha256": "a64fc11c63ab7ff30cb30365ffb0464b2f8ecef34a4ef2534b741f3691b779bf",
+      "size": 635
+    },
+    {
+      "path": "./examples/microapp/main/pipeline.c",
+      "sha256": "342740815c61c47118f57e9be5ef737e5419b824d32ded2bf9c032833887e9c1",
+      "size": 23302
+    },
+    {
+      "path": "./examples/microapp/main/pipeline.h",
+      "sha256": "e32d43a193c612bd23cd4ee050f5488ae05594a728eeec6077120fab4adc06b6",
+      "size": 3493
+    },
+    {
+      "path": "./examples/microapp/partitions.csv",
+      "sha256": "f091429e047fa7698942f0ed9111425523572ec491ead4fe35dd949b72b999d5",
+      "size": 238
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults",
+      "sha256": "ad24394f33ee58429f775c8f4f3b0c60b808812bb0c7131c053839f5847718c6",
+      "size": 2125
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults.esp32",
+      "sha256": "a8980022c7ce55c6d0266b532c98147fd6aaf981698b6dc8d36a5ed2cb651ea1",
+      "size": 285
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults.esp32c3",
+      "sha256": "91caa41bc55d6a23c0fea394518b41873d4cd26c01708f336ac0fefcbb851d46",
+      "size": 375
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults.esp32c6",
+      "sha256": "3116674c5da44fb2516f66df21f51257827592b0540ca40ff221c882476206b4",
+      "size": 262
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults.esp32s2",
+      "sha256": "d02386f78363a1c1b9f0815400faffc2d25048140303461414aa3bd233fd4dce",
+      "size": 1623
+    },
+    {
+      "path": "./examples/microapp/sdkconfig.defaults.esp32s3",
+      "sha256": "682a0a1ed23205fc00f65a8b2b4bfe2c48f9061df27efbe544bb7480efd4ec8e",
+      "size": 390
+    },
+    {
+      "path": "./examples/microapp/tools/embed_assets.py",
+      "sha256": "c70acce3731b0460d0cd2bc1010adafa9ee3bf8e7a9df9c6f5af1db996a4079c",
+      "size": 3984
+    },
+    {
+      "path": "./pc/Makefile",
+      "sha256": "527f1390bacef085d5fb7085ded147bcb0a70ee2567a572592cf8e1de22bfa8b",
+      "size": 7392
+    },
+    {
+      "path": "./pc/README.md",
+      "sha256": "b9871f3ed506466293e522d03c0b24fd19e402f719e0c1e2b3a7b255712bd05a",
+      "size": 4551
+    },
+    {
+      "path": "./pc/libpyramidic.map",
+      "sha256": "64862f39af0b2c6d192fa9343e7b748275ca0af3ba9827c59e7a11fc7370bb1b",
+      "size": 719
+    },
+    {
+      "path": "./pc/main.c",
+      "sha256": "114eefc9a8b30276a4458f8c736f9b7cafd76ae358eb6db290d7d0172994ac52",
+      "size": 5497
+    },
+    {
+      "path": "./pc/wave.c",
+      "sha256": "197aef7d721dbadb226a3a735f6fe4154e7cff6266ee5069489f5c7704bfad6b",
+      "size": 10501
+    },
+    {
+      "path": "./pc/wave.h",
+      "sha256": "cc3170499c797bcf4dac73c1cb66cc38de33d25f254867874d812c8c8dc9392e",
+      "size": 581
+    }
+  ]
+}

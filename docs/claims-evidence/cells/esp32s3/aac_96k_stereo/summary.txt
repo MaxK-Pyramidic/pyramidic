@@ -1,0 +1,28 @@
+I (321) cpu_start: ELF file SHA256:  09ec4d15cd903826...
+
+I (437) MICROAPP: Pyramidic micro-app build=09ec4d15cd903826
+
+I (447) MICROAPP: fingerprint: mode=ab element=both flavour=aac_96k_stereo codec=aac nominal=96000 dsp=96000 path=pyramid form=unified-pyramid sink=pcm5102a pins=17/18/19 xsmt=13 start=3.2 max=64.0 tol=3.5 PAGE=2048B FRAMES=512 RESERVE=3 FEED_MODE=1 WAIT=10ms OUT_HALF_W=0 OUT_START=1 rings=4096/8192/8192 heap=316K
+
+I (477) MICROAPP: speed contract: element min=0.1x max=64.0x, search policy start=3.2x max=64.0x
+
+W (6657) AAC_DECODER: Output aborted -3 4096
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"aac_96k_stereo","codec":"aac","nominal_rate":96000,"decoded_rate":96000,"dsp_rate":96000,"path":"pyramid","element":"pyramidic","target":5.214,"ceiling":5.214,"window_rtf":5.057,"full_rtf":5.070,"min_heap_kb":91,"min_largest_kb":55,"frames":2217545,"wall_us":4556339,"music_info":true,"build":"09ec4d15cd903826"}
+
+W (45657) AAC_DECODER: Output aborted -3 4096
+
+W (51887) AAC_DECODER: Output aborted -3 4096
+
+W (58077) AAC_DECODER: Output aborted -3 4096
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"aac_96k_stereo","codec":"aac","nominal_rate":96000,"decoded_rate":96000,"dsp_rate":96000,"path":"pyramid","element":"audio_sonic","target":2.772,"ceiling":2.772,"window_rtf":2.720,"full_rtf":2.731,"min_heap_kb":72,"min_largest_kb":30,"frames":2214148,"wall_us":8446528,"music_info":true,"build":"09ec4d15cd903826"}
+
+MICROAPP_AB {"schema":1,"mode":"ab","flavour":"aac_96k_stereo","codec":"aac","nominal_rate":96000,"dsp_rate":96000,"path":"pyramid","pyramidic_target":5.214,"pyramidic_ceiling":5.214,"pyramidic_full_rtf":5.070,"adf_target":2.772,"adf_ceiling":2.772,"adf_full_rtf":2.731,"ratio":1.857,"pyramidic_min_heap_kb":91,"pyramidic_min_largest_kb":55,"build":"09ec4d15cd903826"}
+
+MICROAPP_CONFIG {"schema":3,"mode":"ab","flavour":"aac_96k_stereo","element":"pyramidic","cpu_mhz":240,"icache_kb":32,"dcache_kb":64,"psram_kb":0,"flash_mb":4,"flash":{"mode":"qio","freq_mhz":80,"mode_source":"esp_flash","freq_source":"kconfig"},"rings":{"src":4096,"dec":8192,"element":8192},"feed":{"wait_ms":10,"mode":1,"calls":5349,"bytes":8912896,"dry":1,"max_burst":4608},"output":{"page_frames":1500,"page_bytes":6000,"start_pages":1,"max_pages":0,"pages_high":1,"pages_alloc":1},"core":{"w_frames":2952,"in":18432,"in_page_bytes":2048,"in_page_frames":512,"in_pages_cfg":3,"in_pages_cap":9,"in_pages_alloc":10,"in_pages_high":10,"out":6000,"skip3":1968,"skipn":246,"budget_frames":2952,"gs":3},"heap_kb":228,"largest_kb":136}
+
+I (69977) MICROAPP: MICROAPP_DONE
+
+MICROAPP_POLL_COUNT=0
+FORCED_GENERIC_COUNT=0

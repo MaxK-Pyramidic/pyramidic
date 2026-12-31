@@ -1,0 +1,178 @@
+[
+  {
+    "flavour": "opus_48k_stereo",
+    "asset": "talking_48k_stereo.opus",
+    "bytes": 139872,
+    "sha256": "f8100c7f37437e8ea8516ca61139b5c50ed641fb3ddceb4331485ace29e61137",
+    "header": "audio_data_opus_48k_stereo.h",
+    "header_bytes": 857187,
+    "symbol": "audio_data_opus_48k_stereo",
+    "codec": "opus",
+    "nominal_rate": 48000
+  },
+  {
+    "flavour": "opus_long_48k_stereo",
+    "asset": "speech_long_48k_stereo.opus",
+    "bytes": 513683,
+    "sha256": "dfc57c58bb0aebf68ca25a07051bed965bfe78b352c7cf05f91e7e3bd65f63d6",
+    "header": "audio_data_opus_long_48k_stereo.h",
+    "header_bytes": 3146804,
+    "symbol": "audio_data_opus_long_48k_stereo",
+    "codec": "opus",
+    "nominal_rate": 48000
+  },
+  {
+    "flavour": "opus_long_48k_mono",
+    "asset": "speech_long_48k_mono.opus",
+    "bytes": 519764,
+    "sha256": "d363aa30114f2cdac73883b0b2a6629cb55143501b5b71db28291b9ff1a90025",
+    "header": "audio_data_opus_long_48k_mono.h",
+    "header_bytes": 3184040,
+    "symbol": "audio_data_opus_long_48k_mono",
+    "codec": "opus",
+    "nominal_rate": 48000
+  },
+  {
+    "flavour": "aac_8k_stereo",
+    "asset": "talking_8k_stereo.aac",
+    "bytes": 131616,
+    "sha256": "6988cb34f23f10b0818de4b26f320cb9bcc7d148a597aeeae1d9e9d274027e55",
+    "header": "audio_data_aac_8k_stereo.h",
+    "header_bytes": 806609,
+    "symbol": "audio_data_aac_8k_stereo",
+    "codec": "aac",
+    "nominal_rate": 8000
+  },
+  {
+    "flavour": "aac_16k_stereo",
+    "asset": "talking_16k_stereo.aac",
+    "bytes": 260800,
+    "sha256": "026db0764aaa2ae9d4f9c944bd47c87a3c111d8ce3ad7490343f06a2478f48a3",
+    "header": "audio_data_aac_16k_stereo.h",
+    "header_bytes": 1597866,
+    "symbol": "audio_data_aac_16k_stereo",
+    "codec": "aac",
+    "nominal_rate": 16000
+  },
+  {
+    "flavour": "aac_22k05_stereo",
+    "asset": "talking_22k05_stereo.aac",
+    "bytes": 340806,
+    "sha256": "d0f346fad810be04f835e6514bca09928547ce4f756db4eb3c9631aed0d3b843",
+    "header": "audio_data_aac_22k05_stereo.h",
+    "header_bytes": 2087914,
+    "symbol": "audio_data_aac_22k05_stereo",
+    "codec": "aac",
+    "nominal_rate": 22050
+  },
+  {
+    "flavour": "aac_44k1_stereo",
+    "asset": "talking_44k1_stereo.aac",
+    "bytes": 377287,
+    "sha256": "499f8abec41d68b6ce89639a80a835fc9d61e8ddb051473df735f0593090f884",
+    "header": "audio_data_aac_44k1_stereo.h",
+    "header_bytes": 2311355,
+    "symbol": "audio_data_aac_44k1_stereo",
+    "codec": "aac",
+    "nominal_rate": 44100
+  },
+  {
+    "flavour": "aac_88k2_stereo",
+    "asset": "talking_88k2_stereo.aac",
+    "bytes": 385494,
+    "sha256": "dc6d06486bc00b8e39cc9db568bc96751bd77a7ffd233401462d505945bcbe41",
+    "header": "audio_data_aac_88k2_stereo.h",
+    "header_bytes": 2361623,
+    "symbol": "audio_data_aac_88k2_stereo",
+    "codec": "aac",
+    "nominal_rate": 88200
+  },
+  {
+    "flavour": "aac_96k_stereo",
+    "asset": "talking_96k_stereo.aac",
+    "bytes": 387338,
+    "sha256": "08f02f01cfd5b4d82a964fadf17d3c7f1d133ab08104aad0da95e0d0ee782edf",
+    "header": "audio_data_aac_96k_stereo.h",
+    "header_bytes": 2372912,
+    "symbol": "audio_data_aac_96k_stereo",
+    "codec": "aac",
+    "nominal_rate": 96000
+  },
+  {
+    "flavour": "aac_long_8k_stereo",
+    "asset": "speech_long_8k_stereo.aac",
+    "bytes": 573718,
+    "sha256": "bc1eeda48ef83e7239fd46288bae92516461270f2a945f8e02188666b0b4b604",
+    "header": "audio_data_aac_long_8k_stereo.h",
+    "header_bytes": 3514508,
+    "symbol": "audio_data_aac_long_8k_stereo",
+    "codec": "aac",
+    "nominal_rate": 8000
+  },
+  {
+    "flavour": "aac_long_16k_stereo",
+    "asset": "speech_long_16k_stereo.aac",
+    "bytes": 1091939,
+    "sha256": "98d186f5ce75fcfcedf609594ee99c163b60983a08bad87c48e864e751c7bd68",
+    "header": "audio_data_aac_long_16k_stereo.h",
+    "header_bytes": 6688618,
+    "symbol": "audio_data_aac_long_16k_stereo",
+    "codec": "aac",
+    "nominal_rate": 16000
+  },
+  {
+    "flavour": "aac_long_22k05_stereo",
+    "asset": "speech_long_22k05_stereo.aac",
+    "bytes": 1433750,
+    "sha256": "1cb44262968766d7da521c5fbd0687230678e61f3391162cc51d94ab118922a3",
+    "header": "audio_data_aac_long_22k05_stereo.h",
+    "header_bytes": 8782220,
+    "symbol": "audio_data_aac_long_22k05_stereo",
+    "codec": "aac",
+    "nominal_rate": 22050
+  },
+  {
+    "flavour": "aac_long_44k1_stereo",
+    "asset": "speech_long_44k1_stereo.aac",
+    "bytes": 1462591,
+    "sha256": "f6ae0b2403c512599978ec49fea78eb7a8658c38a6957cdd7515cb6ce05f2c86",
+    "header": "audio_data_aac_long_44k1_stereo.h",
+    "header_bytes": 8958865,
+    "symbol": "audio_data_aac_long_44k1_stereo",
+    "codec": "aac",
+    "nominal_rate": 44100
+  },
+  {
+    "flavour": "aac_long_88k2_stereo",
+    "asset": "speech_long_88k2_stereo.aac",
+    "bytes": 1497838,
+    "sha256": "11dd7b25e6af9041d47e1412b3d729670aacb0a07dad772a14869371529363b3",
+    "header": "audio_data_aac_long_88k2_stereo.h",
+    "header_bytes": 9174753,
+    "symbol": "audio_data_aac_long_88k2_stereo",
+    "codec": "aac",
+    "nominal_rate": 88200
+  },
+  {
+    "flavour": "aac_long_96k_stereo",
+    "asset": "speech_long_96k_stereo.aac",
+    "bytes": 1509516,
+    "sha256": "2ac210712505f5e8efc47cfd40e80e3f3eb3cef39772a66ee3624310f75e68a1",
+    "header": "audio_data_aac_long_96k_stereo.h",
+    "header_bytes": 9246276,
+    "symbol": "audio_data_aac_long_96k_stereo",
+    "codec": "aac",
+    "nominal_rate": 96000
+  },
+  {
+    "flavour": "aac_long_44k1_mono",
+    "asset": "speech_long_44k1_mono.aac",
+    "bytes": 1573916,
+    "sha256": "e2a2fb994391582a41062abf2f4cf477a17579e6475a8d2adc81e9b3a25b901f",
+    "header": "audio_data_aac_long_44k1_mono.h",
+    "header_bytes": 9640721,
+    "symbol": "audio_data_aac_long_44k1_mono",
+    "codec": "aac",
+    "nominal_rate": 44100
+  }
+]

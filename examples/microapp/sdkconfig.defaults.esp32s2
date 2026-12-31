@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+# ESP32-S2: 240 MHz, USB-CDC console, 16 KB I-cache, 8 KB D-cache, WDT off.
+# Rationale: single-core USB-CDC console needs headroom; 240 MHz matches the
+# other targets. The 16 KB I-cache with an 8 KB D-cache (32 B line) and the
+# smaller 1K/4K/2K rings below are the shipped S2 shape: with the 16 KB
+# I-cache the 8 KB decoder ring starved the ADF leg, and the 1K/4K/2K shape
+# additionally lets the Pyramidic leg run AAC 96 kHz (the ADF reference leg
+# crashes on AAC 96 kHz at either cache size); QIO is the shipped flash mode
+# (see sdkconfig.defaults).
+CONFIG_IDF_TARGET="esp32s2"
+CONFIG_IDF_TARGET_ESP32S2=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=240
+CONFIG_ESP32S2_DEFAULT_CPU_FREQ_240=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+CONFIG_ESP32S2_INSTRUCTION_CACHE_16KB=y
+CONFIG_ESP32S2_INSTRUCTION_CACHE_8KB=n
+CONFIG_ESP32S2_INSTRUCTION_CACHE_WRAP=n
+CONFIG_ESP32S2_DATA_CACHE_8KB=y
+CONFIG_ESP32S2_DATA_CACHE_16KB=n
+CONFIG_ESP32S2_DATA_CACHE_LINE_32B=y
+# ESP32-S2 ships a 1-page input reserve (the default is 3): each reserve page
+# costs 2,048 B of the frozen input pool and the small pool keeps heap headroom.
+CONFIG_MICROAPP_INPUT_RESERVE_PAGES=1
+CONFIG_MICROAPP_SOURCE_OUT_RB=1024
+CONFIG_MICROAPP_DECODER_OUT_RB=4096
+CONFIG_MICROAPP_ELEMENT_OUT_RB=2048
+CONFIG_MICROAPP_AAC_SOURCE_OUT_RB=1024
+CONFIG_MICROAPP_AAC_DECODER_OUT_RB=4096
+CONFIG_MICROAPP_AAC_ELEMENT_OUT_RB=2048
+CONFIG_ESP_TASK_WDT_EN=n
+CONFIG_ESP_CONSOLE_USB_CDC=y
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+CONFIG_ESP_CONSOLE_UART_CUSTOM=n
+CONFIG_ESP_CONSOLE_NONE_CUSTOM=n

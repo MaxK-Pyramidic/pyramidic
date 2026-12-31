@@ -1,0 +1,196 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  pc-hash-1:
+    name: PC build and golden check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install clang
+        run: sudo apt-get update && sudo apt-get install -y clang
+      - name: Native GCC build and golden check
+        run: make -C pc clean all check
+      - name: x86-64-v2 GCC build and golden check
+        run: make -C pc clean MARCH=-march=x86-64-v2 all check
+      - name: Native Clang build and golden check
+        run: make -C pc CC=clang clean all check
+
+  archive-1:
+    name: Archive install and consumer check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install clang
+        run: sudo apt-get update && sudo apt-get install -y clang
+      - name: Install, verify symbols, link consumers, and uninstall
+        run: |
+          set -e
+          DESTDIR="$(pwd)/../pyramidic-install"
+          cat > ../pyramidic-consumer.c <<'EOF'
+          #include <stdio.h>
+          #include "pyramidic.h"
+
+          int main(void) {
+            short in[1024];
+            short out[4096];
+            for (int i = 0; i < 1024; i++) in[i] = (short)(i * 31);
+            pyramidicStream stream = pyramidicCreateStream(44100, 1);
+            if (stream == NULL) return 1;
+            pyramidicSetSpeed(stream, 1.5f);
+            if (!pyramidicWriteShortToStream(stream, in, 1024)) return 2;
+            int produced = 0;
+            int n;
+            while ((n = pyramidicReadShortFromStream(stream, out, 4096)) > 0) produced += n;
+            pyramidicFlushStream(stream);
+            while ((n = pyramidicReadShortFromStream(stream, out, 4096)) > 0) produced += n;
+            printf("ver=%s capacity=%d min=%.3f max=%.1f out_frames=%d\n",
+                   PYRAMIDIC_VERSION,
+                   pyramidicInputCapacity(stream),
+                   (double)pyramidicGetMinSpeed(),
+                   (double)pyramidicGetMaxSpeed(), produced);
+            pyramidicDestroyStream(stream);
+            return produced > 0 ? 0 : 3;
+          }
+          EOF
+          make -C pc install DESTDIR="$DESTDIR"
+          test ! -e "$DESTDIR/usr/local/include/pyramidic_element.h"
+          SYM_COUNT="$(nm -D --defined-only "$DESTDIR/usr/local/lib/libpyramidic.so.1.0.0" | awk '$2 ~ /^[TDRB]$/ {c++} END {print c+0}')"
+          test "$SYM_COUNT" -eq 19
+          gcc ../pyramidic-consumer.c -I"$DESTDIR/usr/local/include" \
+            "$DESTDIR/usr/local/lib/libpyramidic.a" -lm -o ../consumer-static
+          ../consumer-static
+          clang ../pyramidic-consumer.c -I"$DESTDIR/usr/local/include" \
+            "$DESTDIR/usr/local/lib/libpyramidic.a" -lm -o ../consumer-clang
+          ../consumer-clang
+          gcc ../pyramidic-consumer.c -I"$DESTDIR/usr/local/include" \
+            -L"$DESTDIR/usr/local/lib" -lpyramidic \
+            -Wl,-rpath,"$DESTDIR/usr/local/lib" -lm -o ../consumer-shared
+          ../consumer-shared
+          make -C pc uninstall DESTDIR="$DESTDIR"
+          test -z "$(find "$DESTDIR" -type f)"
+
+  five-target:
+    name: Micro-app build (${{ matrix.target }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [esp32, esp32s2, esp32s3, esp32c3, esp32c6]
+    container:
+      image: espressif/idf:v5.1.6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build micro-app for ${{ matrix.target }}
+        shell: bash
+        env:
+          TARGET: ${{ matrix.target }}
+        run: |
+          set -eo pipefail
+          if ! command -v idf.py >/dev/null 2>&1; then
+            . /opt/esp/idf/export.sh
+          fi
+          # Fetch pinned esp-adf v2.7 (9cf556de) and only its two required
+          # submodules shallowly; skip esp-adf's esp-idf submodule (the
+          # container already ships ESP-IDF v5.1.6 at /opt/esp/idf).
+          git -c protocol.version=2 clone --depth 1 --branch v2.7 \
+            https://github.com/espressif/esp-adf.git /opt/esp-adf
+          test "$(git -C /opt/esp-adf rev-parse --short=8 HEAD)" = "9cf556de"
+          for pair in \
+            "components/esp-adf-libs https://github.com/espressif/esp-adf-libs.git" \
+            "components/esp-sr https://github.com/espressif/esp-sr.git"; do
+            set -- $pair
+            sub_path="$1"
+            sub_url="$2"
+            sub_sha="$(git -C /opt/esp-adf ls-tree HEAD "$sub_path" | awk '{print $3}')"
+            mkdir -p "/opt/esp-adf/$sub_path"
+            git -C "/opt/esp-adf/$sub_path" init
+            git -C "/opt/esp-adf/$sub_path" -c protocol.version=2 fetch --no-tags --depth 1 "$sub_url" "$sub_sha"
+            git -C "/opt/esp-adf/$sub_path" checkout --detach FETCH_HEAD
+          done
+          export ADF_PATH=/opt/esp-adf
+          cd examples/microapp
+          rm -rf build sdkconfig dependencies.lock managed_components
+          idf.py set-target "$TARGET" build
+          grep -q '^CONFIG_ESPTOOLPY_FLASHMODE_QIO=y$' sdkconfig
+          grep -q '^CONFIG_MICROAPP_OPUS_HOT_IRAM=y$' sdkconfig
+
+  docs:
+    name: Docs link and anchor check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check relative links and anchors
+        run: |
+          python3 - <<'EOF'
+          import os, re, sys
+          root = "."
+          def slug(h):
+              h = re.sub(r"`([^`]*)`", r"\1", h)
+              h = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", h)
+              h = h.strip().lower()
+              h = "".join(c for c in h if c.isalnum() or c in " -_")
+              return h.replace(" ", "-")
+          def headings(md):
+              out = []
+              infence = False
+              for line in open(md, errors="replace").read().splitlines():
+                  if line.strip().startswith("```"):
+                      infence = not infence
+                      continue
+                  if infence:
+                      continue
+                  m = re.match(r"^#{1,6}\s+(.*?)\s*$", line)
+                  if m:
+                      out.append(slug(m.group(1)))
+              return set(out)
+          files = []
+          for dp, dn, fn in os.walk(root):
+              dn[:] = [d for d in dn if d not in (".git", "build", "managed_components")]
+              for f in fn:
+                  if f.endswith(".md"):
+                      files.append(os.path.join(dp, f))
+          files.sort()
+          cache = {}
+          ok = dead = 0
+          for md in files:
+              rel = os.path.relpath(md, root)
+              txt = open(md, errors="replace").read()
+              for m in re.finditer(r"(!?)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)", txt):
+                  if m.group(1):
+                      continue
+                  target = m.group(2)
+                  if re.match(r"^(https?:|mailto:|#)", target):
+                      if target.startswith("#"):
+                          if md not in cache:
+                              cache[md] = headings(md)
+                          if target[1:] in cache[md]:
+                              ok += 1
+                          else:
+                              dead += 1
+                              print("DEAD %s -> %s" % (rel, target))
+                      continue
+                  path, _, frag = target.partition("#")
+                  tp = os.path.normpath(os.path.join(os.path.dirname(md), path))
+                  if not os.path.exists(tp):
+                      dead += 1
+                      print("DEAD %s -> %s" % (rel, target))
+                      continue
+                  if frag and tp.endswith(".md"):
+                      if tp not in cache:
+                          cache[tp] = headings(tp)
+                      if frag in cache[tp]:
+                          ok += 1
+                      else:
+                          dead += 1
+                          print("DEAD-ANCHOR %s -> %s" % (rel, target))
+                  else:
+                      ok += 1
+          print("SUMMARY: files=%d links_ok=%d dead=%d" % (len(files), ok, dead))
+          sys.exit(1 if dead else 0)
+          EOF

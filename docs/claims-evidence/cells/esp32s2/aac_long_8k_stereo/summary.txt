@@ -1,0 +1,52 @@
+I (258) MICROAPP: Pyramidic micro-app build=d2606c16ff3bdb63
+
+I (268) MICROAPP: fingerprint: mode=ab element=both flavour=aac_long_8k_stereo codec=aac nominal=8000 dsp=8000 path=pyr2 form=unified-pyramid sink=pcm5102a pins=18/17/16 xsmt=13 start=3.2 max=64.0 tol=3.5 PAGE=2048B FRAMES=512 RESERVE=1 FEED_MODE=1 WAIT=10ms OUT_HALF_W=0 OUT_START=1 rings=1024/4096/2048 heap=216K
+
+I (298) MICROAPP: speed contract: element min=0.1x max=64.0x, search policy start=3.2x max=64.0x
+
+W (6688) AAC_DECODER: Output aborted -3 4096
+
+W (13208) AAC_DECODER: Output aborted -3 4096
+
+W (19768) AAC_DECODER: Output aborted -3 4096
+
+W (26278) AAC_DECODER: Output aborted -3 4096
+
+W (32798) AAC_DECODER: Output aborted -3 4096
+
+W (39308) AAC_DECODER: Output aborted -3 4096
+
+W (45818) AAC_DECODER: Output aborted -3 4096
+
+W (52328) AAC_DECODER: Output aborted -3 4096
+
+W (58838) AAC_DECODER: Output aborted -3 4096
+
+W (65348) AAC_DECODER: Output aborted -3 4096
+
+W (71868) AAC_DECODER: Output aborted -3 4096
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"aac_long_8k_stereo","codec":"aac","nominal_rate":8000,"decoded_rate":8000,"dsp_rate":8000,"path":"pyr2","element":"pyramidic","target":20.697,"ceiling":20.697,"window_rtf":21.577,"full_rtf":20.224,"min_heap_kb":28,"min_largest_kb":14,"frames":679528,"wall_us":4199994,"music_info":true,"build":"d2606c16ff3bdb63"}
+
+W (129208) AAC_DECODER: Output aborted -3 4096
+
+W (135718) AAC_DECODER: Output aborted -3 4096
+
+W (142228) AAC_DECODER: Output aborted -3 4096
+
+W (148738) AAC_DECODER: Output aborted -3 4096
+
+W (155248) AAC_DECODER: Output aborted -3 4096
+
+W (161758) AAC_DECODER: Output aborted -3 4096
+
+MICROAPP_RESULT {"schema":1,"mode":"ab","flavour":"aac_long_8k_stereo","codec":"aac","nominal_rate":8000,"decoded_rate":8000,"dsp_rate":8000,"path":"pyr2","element":"audio_sonic","target":8.000,"ceiling":8.000,"window_rtf":8.192,"full_rtf":7.959,"min_heap_kb":29,"min_largest_kb":14,"frames":671744,"wall_us":10550000,"music_info":true,"build":"d2606c16ff3bdb63"}
+
+MICROAPP_AB {"schema":1,"mode":"ab","flavour":"aac_long_8k_stereo","codec":"aac","nominal_rate":8000,"dsp_rate":8000,"path":"pyr2","pyramidic_target":20.697,"pyramidic_ceiling":20.697,"pyramidic_full_rtf":20.224,"adf_target":8.000,"adf_ceiling":8.000,"adf_full_rtf":7.959,"ratio":2.541,"pyramidic_min_heap_kb":28,"pyramidic_min_largest_kb":14,"build":"d2606c16ff3bdb63"}
+
+MICROAPP_CONFIG {"schema":3,"mode":"ab","flavour":"aac_long_8k_stereo","element":"pyramidic","cpu_mhz":240,"icache_kb":16,"dcache_kb":8,"psram_kb":0,"flash_mb":4,"flash":{"mode":"qio","freq_mhz":80,"mode_source":"esp_flash","freq_source":"kconfig"},"rings":{"src":1024,"dec":4096,"element":2048},"feed":{"wait_ms":10,"mode":1,"calls":2301,"bytes":2887680,"dry":0,"max_burst":1024},"output":{"page_frames":124,"page_bytes":496,"start_pages":1,"max_pages":0,"pages_high":1,"pages_alloc":1},"core":{"w_frames":246,"in":4096,"in_page_bytes":2048,"in_page_frames":512,"in_pages_cfg":1,"in_pages_cap":2,"in_pages_alloc":3,"in_pages_high":3,"out":496,"skip3":0,"skipn":246,"budget_frames":246,"gs":2},"heap_kb":36,"largest_kb":14}
+
+I (176198) MICROAPP: MICROAPP_DONE
+
+MICROAPP_POLL_COUNT=0
+FORCED_GENERIC_COUNT=0

@@ -1,0 +1,56 @@
+# SPDX-License-Identifier: Apache-2.0
+# Copyright (c) 2026 MaxK
+# Pyramidic micro-app base defaults.
+# Rationale: no wireless, 4 MB flash, custom partition table, release build,
+# dual-core, custom board (pin shim only), and the shipped A/B defaults.
+# Shipped overrides: page 2048 B (fixed), reserve 3 pages, rings 4096/8192/8192
+# (ESP32-S2 reserve 1 page and rings 1024/4096/2048; see
+# sdkconfig.defaults.esp32s2).
+
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_ESPTOOLPY_FLASHSIZE="4MB"
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHFREQ_80M=y
+
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ=240
+
+CONFIG_ESP_WIFI_ENABLED=n
+CONFIG_BT_ENABLED=n
+CONFIG_ESP_TASK_WDT_TIMEOUT_S=60
+
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+CONFIG_PARTITION_TABLE_FILENAME="partitions.csv"
+
+CONFIG_COMPILER_OPTIMIZATION_LEVEL_RELEASE=y
+CONFIG_FREERTOS_ENABLE_BACKWARD_COMPATIBILITY=y
+CONFIG_FREERTOS_UNICORE=n
+
+# The app uses a PCM5102A I2S sink and no codec chip. The custom board choice
+# leaves ADF's audio_board empty; components/audio_board/board_pins.c supplies get_i2s_pins().
+CONFIG_AUDIO_BOARD_CUSTOM=y
+
+CONFIG_MICROAPP_MODE_AB=y
+CONFIG_MICROAPP_FLAVOUR_OPUS_48K_STEREO=y
+CONFIG_MICROAPP_HEARTBEAT=y
+CONFIG_MICROAPP_START_SPEED=32
+CONFIG_MICROAPP_MAX_SPEED=640
+CONFIG_MICROAPP_TOLERANCE_PCT=35
+# XSMT 13 is the default PCM5102A wiring (ESP32-C3: 10); -1 opts out.
+CONFIG_MICROAPP_PCM5102_XSMT_GPIO=13
+
+# The core search form, the 2,048-byte input page size, and the
+# paged-input/direct-feed shape are fixed in the app build recipe
+# (main/CMakeLists.txt); the input reserve page count is menuconfig-selectable
+# (0-8) and the other pipeline knobs stay fixed.
+CONFIG_MICROAPP_INPUT_RESERVE_PAGES=3
+
+# Shipped rings: 4K/8K/8K for both codecs on every target except ESP32-S2,
+# which overrides to 1K/4K/2K in sdkconfig.defaults.esp32s2.
+CONFIG_MICROAPP_SOURCE_OUT_RB=4096
+CONFIG_MICROAPP_DECODER_OUT_RB=8192
+CONFIG_MICROAPP_ELEMENT_OUT_RB=8192
+CONFIG_MICROAPP_AAC_SOURCE_OUT_RB=4096
+CONFIG_MICROAPP_AAC_DECODER_OUT_RB=8192
+CONFIG_MICROAPP_AAC_ELEMENT_OUT_RB=8192

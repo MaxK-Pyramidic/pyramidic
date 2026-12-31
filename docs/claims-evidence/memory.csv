@@ -1,0 +1,6 @@
+board,pyramidic_basis,pyramidic_cells,pyramidic_min_heap_kb,pyramidic_min_largest_kb,adf_basis,adf_cells,adf_min_heap_kb,adf_min_largest_kb,note
+esp32,16 PASS cells,16,67,40,16 PASS cells,16,49,22,
+esp32s2,Pyramidic-completed cells (10 PASS + 6 †),16,9,5,10 PASS cells († N/A),10,22,7,"† cells N/A — ADF leg rc=-1, no ADF memory sample"
+esp32s3,16 PASS cells,16,91,55,16 PASS cells,16,72,30,
+esp32c3,16 PASS cells,16,73,52,16 PASS cells,16,61,24,
+esp32c6,16 PASS cells,16,216,200,16 PASS cells,16,198,164,

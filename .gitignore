@@ -1,0 +1,21 @@
+# Build outputs and generated configuration
+build/
+build-*/
+managed_components/
+dependencies.lock
+sdkconfig*
+!sdkconfig.defaults
+!sdkconfig.defaults.*
+
+# PC build outputs
+pc/*.o
+pc/*.a.o
+pc/pyramidic
+pc/libpyramidic.a
+pc/libpyramidic.so*
+pc/test*.wav
+
+# Python and editor caches
+__pycache__/
+*.pyc
+.cache/
